@@ -1,0 +1,70 @@
+{
+  "description": "NovelAI Diffusion V5 Full parameters used to generate art/concept-ai/normal-standing-nai-raw.png.",
+  "endpoint": "https://image.novelai.net/ai/generate-image",
+  "model": "nai-diffusion-5-full",
+  "action": "generate",
+  "output_raw": "art/concept-ai/normal-standing-nai-raw.png",
+  "output_polished": "art/concept-ai/normal-standing.jpg",
+  "post_polish_notes": [
+    "Shifted the coat, skirt, inner hair, hip pouch, sock stripe, and lower tail from slightly mint-teal tones to DeskFleet sky ice-blue (#9AD9FF / #4DB5FF).",
+    "Reshaped the ears into plush triangular snow-white Arctic fox ears with soft coral-pink inner fur.",
+    "Painted over the placeholder hairclip with the dark-navy DeskFleet curled Arctic fox enamel hairpin, matching the angle and cel-shaded lighting."
+  ],
+  "parameters": {
+    "params_version": 4,
+    "width": 832,
+    "height": 1216,
+    "scale": 5.5,
+    "sampler": "k_euler_ancestral",
+    "steps": 28,
+    "seed": 3966549390,
+    "n_samples": 1,
+    "ucPreset": 0,
+    "qualityToggle": true,
+    "dynamic_thresholding": false,
+    "controlnet_strength": 1.0,
+    "legacy": false,
+    "add_original_image": true,
+    "cfg_rescale": 0.0,
+    "noise_schedule": "karras",
+    "legacy_v3_extend": false,
+    "skip_cfg_above_sigma": null,
+    "deliberate_euler_ancestral_bug": false,
+    "prefer_brownian": true,
+    "v4_prompt": {
+      "caption": {
+        "base_caption": "1girl, solo, full body, standing, simple background, white background, crisp cel shading, clean anime lineart, bright clean lighting, 1.15::three-quarter view, slight turn looking back at viewer, natural relaxed posture ::, -1.2::floating screen, hologram window, smartphone, pointing at screen, cluttered background ::, very aesthetic, masterpiece, no text",
+        "char_captions": [
+          {
+            "char_caption": "1.2::tall slender mature young woman, 7 heads tall, composed older sister, calm gentle smile ::, arctic fox girl, 1.35::large upright white fox ears, pink inner ears, bare ears ::, 1.4::huge fluffy white fox tail with pale ice-blue underside gradient, tail curving visibly out to the side behind legs ::, 1.2::long white hair, pastel ice-blue inner hair, peekaboo highlights ::, ahoge, calm slim ice-blue eyes, thin half-rim glasses, small dark navy square hairclip with tiny white fox icon on bangs, 1.25::semi-transparent cel-shaded mini naval captain's cap seated naturally between fox ears, pale ice-blue crown, translucent dark navy visor and band, crisp pure white ship wheel emblem, white ahoge and ear outlines subtly visible through translucent cap, no neon glow ::, 1.15::open straight knee-length pastel ice-blue trench coat, crisp pure white notched lapels, pure white folded cuffs with thin gold trim, dark midnight-navy inner lining ::, subtle gold shoulder tabs, crisp white collared shirt, slim dark navy necktie, white miniature ship's helm tie clip, 1.2::black fingerless gloves, bare fingers ::, right hand casually in coat pocket, left arm relaxed at side, 1.15::pastel ice-blue pleated skirt with white horizontal stripe and black bottom border ::, black utility waist belt with silver buckle, small pastel ice-blue hip pouch, tiny black USB security key charm hanging from pouch, white thighhighs with thin ice-blue top stripe, 1.15::two-tone ankle boots with continuous white front panel and dark navy sides, ankle buckle strap ::, -1.2::neon glow, hologram aura, headphones, earpiece, wristwatch, circuit pattern on tail, fluttering ribbons, chibi, loli ::",
+            "centers": [
+              {
+                "x": 0.5,
+                "y": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "use_coords": false,
+      "use_order": true
+    },
+    "v4_negative_prompt": {
+      "caption": {
+        "base_caption": "lowres, artistic error, film grain, scan artifacts, worst quality, bad quality, jpeg artifacts, very displeasing, chromatic aberration, dithering, halftone, screentone, multiple views, logo, too many watermarks, negative space, blank page, missing tail, no tail, orange ear fluff, full-finger gloves, neon glow, glowing aura, floating screen, hologram window, smartphone, holding phone, pointing, headphones, headset, earpiece, wristwatch, circuit pattern, ribbons, streamers, chibi, childlike, loli, cropped, out of frame, extra tail, multiple tails",
+        "char_captions": [
+          {
+            "char_caption": "",
+            "centers": [
+              {
+                "x": 0.5,
+                "y": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "legacy_uc": false
+    }
+  }
+}
