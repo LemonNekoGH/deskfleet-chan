@@ -1,0 +1,20 @@
+{
+  "annotator": "lemonneko",
+  "items": {
+    "normal-standing.jpg": {
+      "answers": {
+        "fox_ears_bare": 1,
+        "cap_present": 1,
+        "cap_translucent_no_glow": 0.5,
+        "cap_white_helm": 1,
+        "hair_two_tone_hairpin": 1,
+        "glasses_and_tie": 1,
+        "coat_h_line": 1,
+        "skirt_stripe_border": 1,
+        "waist_pouch_usb_key": 0.5,
+        "boots_and_tail": 1,
+        "state_specific_rule": 1
+      }
+    }
+  }
+}

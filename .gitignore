@@ -1,6 +1,13 @@
 .DS_Store
 .env
 .env.*
+!.env.example
 *.swp
 *.swo
 *~
+node_modules/
+.vieval/
+evals/node_modules/
+evals/.vieval/
+evals/annotations/*.local.json
+*.tsbuildinfo

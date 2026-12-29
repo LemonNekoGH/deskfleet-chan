@@ -1,0 +1,226 @@
+# Machine-readable character specification and evaluation contract for DeskFleet-chan (v1).
+# Consumed by AI agents and the vieval evaluation suite under ../evals/.
+# Human-readable sheets: character-spec.md (EN) and character-spec.zh-CN.md (ZH).
+
+version: 1
+id: deskfleet-chan
+status: unofficial-fan-concept
+upstream_inspiration: https://github.com/yet-another-ai/deskfleet
+
+references:
+  canonical_standing: art/concept-ai/normal-standing.jpg
+  proportion_mannequin: spec/mannequin-7head.jpg
+  palette_card: spec/palette.svg
+  archive_raw_v1: prompts/novelai-v5/archive/v1-seed-3966549390-raw.png
+
+identity:
+  species: arctic_fox_girl
+  archetype: self_proclaimed_captain_sre_older_sister
+  standing_proportion_heads: 7.0
+  cap_lore: >-
+    A real physical mini naval captain's cap kept at home and projected onto her head between her ears;
+    renders with ordinary cel-shaded fabric/lineart at ~55-65% opacity (intangible, non-glowing).
+
+palette:
+  snow_white:
+    hex: "#FFFFFF"
+    alt_hex: "#FDFDFE"
+    role: Outer hair, outer fox ears, upper tail, shirt, coat lapels & cuffs, helm cap emblem & tie clip, over-knee socks, skirt white stripe
+  sky_ice_blue:
+    hex: "#9AD9FF"
+    alt_hex: "#94D4FC"
+    primary_garment_target: true
+    role: Straight knee-length H-line trench coat, pleated skirt body, hip pouch, softer inner-hair transition
+  bright_azure:
+    hex: "#4DB5FF"
+    alt_hex: "#4FB2FA"
+    role: Inner-layer hair highlights, lower tail gradient, ice-blue eyes, lapel mic status LED
+  midnight_navy:
+    hex: "#060C25"
+    alt_hex: "#050A20"
+    role: Fox hairpin base, slim necktie, coat inner lining, fingerless gloves, utility belt, skirt bottom hem, ankle boots
+  soft_coral_pink:
+    hex: "#FF3258"
+    softened: true
+    role: Inner fox ear fur and tiny inner ears on the curled fox hairpin
+  silver_white:
+    hex: "#E6EDF5"
+    role: Hairpin rim, shoulder tabs, thin cuff piping, belt and boot buckles
+
+states:
+  normal:
+    background: "#FFFFFF"
+    floating_screens: false
+    cap_appearance: steady_pale_ice_blue_and_navy_60_percent_opacity
+  working:
+    floating_screens: true
+    screen_geometry: single_45_degree_curved_translucent_ar_screen_facing_character
+    interaction: hands_free_via_ar_glasses_and_lapel_mic
+  warning:
+    expression: slightly_flustered
+    cap_appearance: fainter_translucent_with_subtle_amber_yellow_tint
+  idle:
+    pose: curled_asleep_inside_oversized_arctic_fox_tail
+
+scenarios:
+  normal-standing:
+    state: normal
+    framing: full_body
+    description: Default 3/4 full-body standing pose on a plain white background.
+  upper-portrait:
+    state: normal
+    framing: upper_body
+    description: Waist-up portrait verifying cap opacity, fox hairpin, AR glasses, lapel mic, and white helm tie clip.
+  working-screen:
+    state: working
+    framing: cowboy_shot
+    description: Working state with a single curved translucent AR screen facing her (no finger-poking pose).
+  flustered-warning:
+    state: warning
+    framing: full_body
+    description: Node-offline warning state with a subtle flustered expression and amber-tinted translucent mini cap.
+
+seeds:
+  smoke: [1001, 1002, 1003, 1004]
+  full: [1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016]
+
+evaluation:
+  # Thresholds for ONNX and pixel-level graders
+  thresholds:
+    # CIELAB Delta-E00 from #9AD9FF: <= 4.0 scores 1.0, >= 22.0 scores 0.0 (linearly interpolated between)
+    palette_delta_e_perfect: 4.0
+    palette_delta_e_zero: 22.0
+    # DeepGHS CCIP character difference vs canonical_standing: <= 0.12 scores 1.0, >= 0.42 scores 0.0
+    ccip_diff_perfect: 0.12
+    ccip_diff_zero: 0.42
+
+  wd14_tags:
+    core:
+      - tag: 1girl
+        min_prob: 0.50
+        applies_to: all
+      - tag: solo
+        min_prob: 0.50
+        applies_to: all
+      - tag: animal_ears
+        alt_tags: [fox_ears, fox_girl]
+        min_prob: 0.35
+        applies_to: all
+      - tag: white_hair
+        alt_tags: [multicolored_hair, two-tone_hair]
+        min_prob: 0.35
+        applies_to: all
+      - tag: ahoge
+        min_prob: 0.25
+        applies_to: all
+      - tag: glasses
+        alt_tags: [semi-rimless_eyewear, eyewear_on_head]
+        min_prob: 0.30
+        applies_to: all
+      - tag: hat
+        alt_tags: [peaked_cap, military_hat, mini_hat]
+        min_prob: 0.25
+        applies_to: all
+      - tag: coat
+        alt_tags: [jacket, long_coat, trench_coat]
+        min_prob: 0.30
+        applies_to: all
+      - tag: necktie
+        alt_tags: [collared_shirt, shirt]
+        min_prob: 0.30
+        applies_to: all
+      - tag: fingerless_gloves
+        alt_tags: [gloves, black_gloves]
+        min_prob: 0.25
+        applies_to: [normal-standing, working-screen, flustered-warning]
+      - tag: pleated_skirt
+        alt_tags: [skirt, blue_skirt, miniskirt]
+        min_prob: 0.30
+        applies_to: [normal-standing, working-screen, flustered-warning]
+      - tag: thighhighs
+        alt_tags: [white_thighhighs]
+        min_prob: 0.30
+        applies_to: [normal-standing, flustered-warning]
+      - tag: tail
+        alt_tags: [fox_tail]
+        min_prob: 0.30
+        applies_to: [normal-standing, working-screen, flustered-warning]
+    forbidden:
+      - tag: headphones
+        max_prob: 0.25
+        applies_to: all
+      - tag: chibi
+        max_prob: 0.25
+        applies_to: all
+      - tag: multiple_tails
+        max_prob: 0.25
+        applies_to: all
+      - tag: cellphone
+        alt_tags: [smartphone, holding_phone]
+        max_prob: 0.25
+        applies_to: all
+
+  # DSG-structured atomic Yes/No questions shared by VLM VQAScore and the human HTML scorecard.
+  # If a parent question in `depends_on` scores 0, dependent child questions automatically score 0.
+  atomic_questions:
+    - id: fox_ears_bare
+      label: { en: "Bare plush Arctic fox ears", zh-Hans: "裸露蓬松雪白北极狐耳（粉内耳、无耳机）" }
+      question: "Does the character have plush triangular white Arctic fox ears with soft pink inner fur and no headphones or ear accessories?"
+      weight: 1.2
+      applies_to: all
+    - id: cap_present
+      label: { en: "Mini captain's cap between ears", zh-Hans: "两耳间佩戴迷你舰长帽" }
+      question: "Is there a small naval captain's cap seated naturally between her two fox ears?"
+      weight: 1.0
+      applies_to: all
+    - id: cap_translucent_no_glow
+      depends_on: cap_present
+      label: { en: "Cap ~60% semi-transparent & non-glowing", zh-Hans: "舰长帽半透明透出底发且无霓虹发光" }
+      question: "Is the mini captain's cap semi-transparent (showing hair or ear outlines faintly underneath) and drawn with normal cel shading rather than a glowing neon hologram?"
+      weight: 1.3
+      applies_to: all
+    - id: cap_white_helm
+      depends_on: cap_present
+      label: { en: "Pure-white ship's wheel cap emblem", zh-Hans: "正面纯白色八辐方向舵帽徽" }
+      question: "Does the front of the captain's cap show a crisp pure-white ship's wheel emblem?"
+      weight: 1.0
+      applies_to: all
+    - id: hair_two_tone_hairpin
+      label: { en: "White hair + ice-blue inner layer + fox hairpin", zh-Hans: "外白内冰蓝挑染 + 呆毛 + 深蓝北极狐发卡" }
+      question: "Does she have long white outer hair with visible sky-blue inner highlights, an ahoge, and a small dark-navy square fox hairpin on her bangs?"
+      weight: 1.2
+      applies_to: all
+    - id: glasses_and_tie
+      label: { en: "Thin half-rim AR glasses & navy tie", zh-Hans: "细半框透明眼镜 + 白衬衫深蓝细领带" }
+      question: "Is she wearing thin half-rim clear glasses along with a white collared shirt and a slim dark-navy necktie?"
+      weight: 1.0
+      applies_to: all
+    - id: coat_h_line
+      label: { en: "Open sky-blue coat (white lapels/cuffs, navy lining)", zh-Hans: "敞穿天空冰蓝风衣（白翻领/白袖口/深蓝内衬）" }
+      question: "Is she wearing an open sky-blue trench coat with pure-white notched lapels, pure-white folded cuffs, and a dark midnight-navy inner lining?"
+      weight: 1.3
+      applies_to: all
+    - id: skirt_stripe_border
+      label: { en: "Sky-blue pleated skirt (white stripe + dark hem)", zh-Hans: "天空冰蓝百褶裙（白横条 + 黑/深蓝底边）" }
+      question: "Is she wearing a sky-blue pleated skirt with a distinct white horizontal stripe above a black or dark-navy bottom hem border?"
+      weight: 1.1
+      applies_to: [normal-standing, working-screen, flustered-warning]
+    - id: waist_pouch_usb_key
+      label: { en: "Hip pouch & hanging USB security key", zh-Hans: "黑色腰带 + 冰蓝腰包 + USB 安全密钥挂件" }
+      question: "Does her black waist belt carry a small sky-blue hip pouch and a tiny black USB security key charm?"
+      weight: 0.9
+      applies_to: [normal-standing, working-screen, flustered-warning]
+    - id: boots_and_tail
+      label: { en: "Midnight-navy ankle boots & white-to-blue fluffy tail", zh-Hans: "纯午夜深蓝短靴（银白扣带）+ 上白下冰蓝大狐尾" }
+      question: "Is she wearing solid dark midnight-navy ankle boots with a silver-white ankle buckle strap, plus a large fluffy fox tail blending from white to sky-blue?"
+      weight: 1.2
+      applies_to: [normal-standing, flustered-warning]
+    - id: state_specific_rule
+      label: { en: "Scenario state accuracy", zh-Hans: "当前状态特征准确（日常无屏 / 工作曲面屏免提 / 告警帽泛琥珀黄）" }
+      question_by_scenario:
+        normal-standing: "Is the background plain white without any floating hologram screens or smartphones?"
+        upper-portrait: "Is the background plain white without any floating hologram screens, showing her white ship's wheel tie clip or lapel mic clearly?"
+        working-screen: "Is there a curved translucent floating screen facing her while her hands remain relaxed (not poking the screen with one index finger)?"
+        flustered-warning: "Does she show a slightly flustered expression while her semi-transparent mini captain's cap takes on a faint amber-yellow warning tint?"
+      weight: 1.1
+      applies_to: all

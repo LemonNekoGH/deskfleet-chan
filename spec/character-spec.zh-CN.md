@@ -3,8 +3,10 @@
 ![DeskFleet-chan v1 概念立绘](../art/concept-ai/normal-standing.jpg)
 
 - 概念立绘（v1）：[`art/concept-ai/normal-standing.jpg`](../art/concept-ai/normal-standing.jpg)
-- NovelAI V5 原始底图（`seed: 3966549390`）：[`art/concept-ai/normal-standing-nai-raw.png`](../art/concept-ai/normal-standing-nai-raw.png)
+- 无损纯色吸色卡（SVG）：[`spec/palette.svg`](palette.svg)
 - 7.0 头身比例参考：[`spec/mannequin-7head.jpg`](mannequin-7head.jpg)
+- 机器可读设定与评测题库：[`spec/character.yaml`](character.yaml)
+- NovelAI V5 初版未修归档底图（`seed: 3966549390`）：[`prompts/novelai-v5/archive/v1-seed-3966549390-raw.png`](../prompts/novelai-v5/archive/v1-seed-3966549390-raw.png)
 - 上游品牌 Logo 参考（不在本仓库 `CC BY 4.0` 授权范围内）：[`logo.svg`](https://github.com/yet-another-ai/deskfleet/blob/main/docs/content/public/logo.svg) · [`icon.png`](https://github.com/yet-another-ai/deskfleet/blob/main/apps/desktop/build/icon.png)
 - 英文版设定：[`spec/character-spec.md`](character-spec.md)
 
@@ -32,10 +34,10 @@
 
 | 名称 | 色值（Hex） | 主要部位 |
 | --- | --- | --- |
-| 雪白 | `#FFFFFF` / `#FDFDFE` | 外层长发、狐耳外侧、尾巴上半段、白衬衫、风衣翻领与挽起的袖口、舵轮帽徽与领带夹、过膝袜、裙摆白条、短靴正面中片 |
+| 雪白 | `#FFFFFF` / `#FDFDFE` | 外层长发、狐耳外侧、尾巴上半段、白衬衫、风衣翻领与挽起的袖口、舵轮帽徽与领带夹、过膝袜、裙摆白条 |
 | 天空冰蓝 | `#9AD9FF` / `#94D4FC` | 及膝直筒风衣、百褶裙主体、腰侧小包、内层挑染浅色过渡 |
 | 亮天蓝 | `#4DB5FF` / `#4FB2FA` | 头发内层挑染、尾巴下半段渐变、冰蓝瞳色、领夹麦指示灯 |
-| 午夜深蓝 | `#060C25` / `#050A20` | Logo 发卡底色、细领带、风衣内衬、露指手套、腰带、裙摆深色底边、短靴两侧 |
+| 午夜深蓝 | `#060C25` / `#050A20` | Logo 发卡底色、细领带、风衣内衬、露指手套、腰带、裙摆深色底边、短靴 |
 | 柔和珊瑚粉 | `#FF3258`（压柔） | 仅用于狐耳内侧绒毛，以及发卡小狐狸图案的内耳 |
 | 银白色 | `#E6EDF5`（冷调金属银白） | 少量五金与滚边点缀：发卡细边、肩章、袖口细边、腰带与短靴金属扣 |
 
@@ -60,7 +62,7 @@
 ### 下装、腰带与鞋袜
 - **百褶裙**：天空冰蓝（`#9AD9FF`）短款百褶裙，裙摆下方有一道纯白横条，最底边压一圈黑/午夜深蓝收边；敞穿的深色内衬风衣刚好在两侧把裙子衬出来。
 - **腰带与挂件**：黑色机能腰带（金属方扣），腰侧挂一个天空冰蓝小包、一张门禁权限卡，包扣上还挂着一枚小巧的黑色 YubiKey 风格 USB 硬件安全密钥。
-- **袜子与短靴**：纯白过膝袜，袜口有一道细冰蓝边；脚穿深午夜蓝与纯白撞色短靴，正面从靴筒中线一直延伸到鞋头是一整块连贯的纯白皮面，两侧是深午夜蓝，脚踝处带一圈扣带。
+- **袜子与短靴**：纯白过膝袜，袜口有一道细冰蓝边；脚穿纯午夜深蓝短靴，脚踝处带一圈银白金属扣带。
 
 ### 尾巴
 - **双色毛绒大尾巴**：身后探出一条很大、蓬松微翘的北极狐尾，上半段雪白，往下自然过渡成天空冰蓝（`#9AD9FF` / `#4DB5FF`）。
@@ -81,7 +83,7 @@
 1. **帽子与舵轮**：小舰长帽落在两耳之间，约 60% 半透明且不发光；帽徽与领带夹上的方向舵均为**纯白色**。
 2. **狐耳**：雪白北极狐耳 + 柔和珊瑚粉内绒毛，耳部不戴任何饰品。
 3. **发色**：外层白发，**内层有明显的天空冰蓝挑染**，头顶带呆毛，刘海别着深蓝北极狐珐琅发卡。
-4. **体态与服装**：正比立绘为 **7.0 头身**修长成熟的大姐姐体态；H 型直筒天空冰蓝风衣（白翻领/白袖口/深蓝内衬）敞穿，内搭冰蓝百褶裙（白条 + 黑底边）与正面连贯白片的撞色短靴。
+4. **体态与服装**：正比立绘为 **7.0 头身**修长成熟的大姐姐体态；H 型直筒天空冰蓝风衣（白翻领/白袖口/深蓝内衬）敞穿，内搭冰蓝百褶裙（白条 + 黑底边）与纯午夜深蓝短靴（银白脚踝扣带）。
 5. **尾巴**：超大蓬松北极狐尾，上雪白、下天空冰蓝自然渐变。
 
 ---
@@ -120,6 +122,6 @@
 
 ---
 
-## 7. 概念图生成记录
+## 7. 生成配方与可复现性评测
 
-`art/concept-ai/` 下的初版概念图由 NovelAI Diffusion V5 Full（`seed: 3966549390`）生成底图并经手工调色修图完成，具体提示词、采样参数与修图说明见 [`prompts/novelai-v5-normal.json`](../prompts/novelai-v5-normal.json)。
+分模型的提示词模板、初版 NovelAI Diffusion V5 Full 归档参数（`seed: 3966549390`）与手修对照说明见 [`prompts/`](../prompts/)；与具体生图模型解耦的还原度评测套件见 [`evals/`](../evals/)。

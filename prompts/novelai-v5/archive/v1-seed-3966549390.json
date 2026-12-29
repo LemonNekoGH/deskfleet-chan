@@ -1,9 +1,9 @@
 {
-  "description": "NovelAI Diffusion V5 Full parameters used to generate art/concept-ai/normal-standing-nai-raw.png.",
+  "description": "Historical NovelAI Diffusion V5 Full parameters that produced prompts/novelai-v5/archive/v1-seed-3966549390-raw.png.",
   "endpoint": "https://image.novelai.net/ai/generate-image",
   "model": "nai-diffusion-5-full",
   "action": "generate",
-  "output_raw": "art/concept-ai/normal-standing-nai-raw.png",
+  "output_raw": "prompts/novelai-v5/archive/v1-seed-3966549390-raw.png",
   "output_polished": "art/concept-ai/normal-standing.jpg",
   "post_polish_notes": [
     "Shifted the coat, skirt, inner hair, hip pouch, sock stripe, and lower tail from slightly mint-teal tones to DeskFleet sky ice-blue (#9AD9FF / #4DB5FF).",

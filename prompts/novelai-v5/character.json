@@ -1,0 +1,28 @@
+{
+  "generator": "novelai-v5",
+  "model": "nai-diffusion-5-full",
+  "endpoint": "https://image.novelai.net/ai/generate-image",
+  "defaults": {
+    "params_version": 4,
+    "width": 832,
+    "height": 1216,
+    "scale": 5.5,
+    "sampler": "k_euler_ancestral",
+    "steps": 28,
+    "ucPreset": 0,
+    "qualityToggle": true,
+    "dynamic_thresholding": false,
+    "controlnet_strength": 1.0,
+    "legacy": false,
+    "add_original_image": true,
+    "cfg_rescale": 0.0,
+    "noise_schedule": "karras",
+    "legacy_v3_extend": false,
+    "skip_cfg_above_sigma": null,
+    "deliberate_euler_ancestral_bug": false,
+    "prefer_brownian": true
+  },
+  "quality_suffix": "very aesthetic, masterpiece, no text",
+  "character_caption": "1.2::tall slender mature young woman, 7 heads tall, composed older sister ::, arctic fox girl, 1.35::plush triangular white arctic fox ears, soft pink inner ears, bare ears ::, 1.4::huge fluffy white fox tail with sky-blue underside gradient ::, 1.2::long white hair, sky-blue inner hair, peekaboo highlights ::, ahoge, calm slim ice-blue eyes, thin half-rim clear glasses, small dark navy square enamel hairclip with silver-white rim and tiny white curled fox icon on bangs, 1.15::open straight knee-length sky-blue trench coat, crisp pure white notched lapels, pure white folded cuffs with thin silver-white trim, dark midnight-navy inner lining ::, subtle silver-white shoulder tabs, crisp white collared shirt, slim dark navy necktie, pure white miniature ship's wheel tie clip, 1.2::black fingerless gloves, bare fingers ::, 1.15::sky-blue pleated skirt with white horizontal stripe and black bottom border ::, black utility waist belt with silver buckle, small sky-blue hip pouch, tiny black USB security key charm hanging from pouch, white thighhighs with thin sky-blue top stripe, 1.15::solid dark midnight-navy ankle boots with silver ankle buckle strap ::, -1.2::neon glow, hologram aura, headphones, earpiece, wristwatch, chibi, loli, gold trim, white boots ::",
+  "negative_base": "lowres, artistic error, film grain, scan artifacts, worst quality, bad quality, jpeg artifacts, very displeasing, chromatic aberration, dithering, halftone, screentone, multiple views, logo, too many watermarks, negative space, blank page, missing tail, no tail, orange ear fluff, full-finger gloves, neon glow, glowing aura, smartphone, holding phone, headphones, headset, earpiece, wristwatch, chibi, childlike, loli, cropped, out of frame, extra tail, multiple tails"
+}

@@ -1,0 +1,40 @@
+{
+  "scenarios": {
+    "normal-standing": {
+      "description": "Default full-body 3/4 standing reference on a plain white background.",
+      "state": "normal",
+      "width": 832,
+      "height": 1216,
+      "base_caption": "1girl, solo, full body, standing, simple background, white background, crisp cel shading, clean anime lineart, bright clean lighting, 1.15::three-quarter view, slight turn looking back at viewer, natural relaxed posture ::, -1.2::floating screen, hologram window, pointing at screen, cluttered background ::",
+      "character_state_append": "calm gentle smile, right hand casually in coat pocket, left arm relaxed at side, tail curving visibly out behind legs, 1.25::semi-transparent cel-shaded mini naval captain's cap seated naturally between fox ears, pale ice-blue crown, translucent dark navy visor and band, crisp pure white ship wheel emblem, white ahoge and ear outlines subtly visible through translucent cap, no neon glow ::",
+      "negative_append": "floating screen, hologram window, pointing"
+    },
+    "upper-portrait": {
+      "description": "Waist-up portrait checking cap transparency, hairpin, AR glasses, lapel mic, and white helm tie clip.",
+      "state": "normal",
+      "width": 1024,
+      "height": 1024,
+      "base_caption": "1girl, solo, upper body, portrait, simple background, white background, crisp cel shading, clean anime lineart, bright clean lighting, looking at viewer, -1.2::floating screen, hologram window, cluttered background ::",
+      "character_state_append": "calm gentle smile, tiny matte-black clip-on wireless lapel mic on white lapel, 1.25::semi-transparent cel-shaded mini naval captain's cap seated naturally between fox ears, pale ice-blue crown, translucent dark navy visor and band, crisp pure white ship wheel emblem, white ahoge and ear outlines subtly visible through translucent cap, no neon glow ::",
+      "negative_append": "floating screen, hologram window"
+    },
+    "working-screen": {
+      "description": "On-duty working state with a 45-degree curved translucent AR screen facing her (hands-free, no finger-poking cliché).",
+      "state": "working",
+      "width": 1024,
+      "height": 1024,
+      "base_caption": "1girl, solo, cowboy shot, standing, simple background, white background, crisp cel shading, clean anime lineart, 1.2::single curved translucent floating screen wrapping around character, back of translucent terminal screen facing viewer, mirrored code panes ::, -1.3::pointing, index finger touching screen, poking screen, speech bubble ::",
+      "character_state_append": "focused calm expression, arms relaxed or crossed, tiny matte-black clip-on wireless lapel mic with small blue LED on white lapel, 1.25::semi-transparent cel-shaded mini naval captain's cap seated naturally between fox ears, pale ice-blue crown, translucent dark navy visor and band, crisp pure white ship wheel emblem, no neon glow ::",
+      "negative_append": "pointing, poking, index finger raised, speech bubble"
+    },
+    "flustered-warning": {
+      "description": "Node-offline warning state: subtle flustered expression and fainter amber-tinted translucent mini captain's cap.",
+      "state": "warning",
+      "width": 832,
+      "height": 1216,
+      "base_caption": "1girl, solo, full body, standing, simple background, white background, crisp cel shading, clean anime lineart, bright clean lighting, three-quarter view",
+      "character_state_append": "1.2::slightly flustered expression, sweatdrop, wry troubled smile ::, 1.3::faint semi-transparent mini naval captain's cap seated between fox ears with subtle amber yellow warning tint, translucent cap, white ahoge and ear outlines visible through cap, no neon glow ::, tail curving out behind legs",
+      "negative_append": "floating screen, hologram window, angry, crying"
+    }
+  }
+}

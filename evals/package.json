@@ -1,0 +1,24 @@
+{
+  "name": "@deskfleet-chan/evals",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "eval:sanity": "vieval run --config ./vieval.config.ts --project sanity",
+    "eval:smoke": "EVAL_TIER=smoke vieval run --config ./vieval.config.ts --project reproducibility",
+    "eval:full": "EVAL_TIER=full vieval run --config ./vieval.config.ts --project reproducibility",
+    "eval:viewer": "vieval viewer ./.vieval/reports --open",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2",
+    "sharp": "^0.34.1",
+    "vieval": "^0.11.2",
+    "yaml": "^2.7.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  }
+}

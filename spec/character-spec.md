@@ -3,8 +3,10 @@
 ![DeskFleet-chan v1 Standing Concept](../art/concept-ai/normal-standing.jpg)
 
 - Standing concept (v1): [`art/concept-ai/normal-standing.jpg`](../art/concept-ai/normal-standing.jpg)
-- Raw NovelAI V5 output (`seed: 3966549390`): [`art/concept-ai/normal-standing-nai-raw.png`](../art/concept-ai/normal-standing-nai-raw.png)
+- Lossless eyedropper swatch card (SVG): [`spec/palette.svg`](palette.svg)
 - 7.0-head proportion guide: [`spec/mannequin-7head.jpg`](mannequin-7head.jpg)
+- Machine-readable spec & eval rubric: [`spec/character.yaml`](character.yaml)
+- Raw NovelAI V5 v1 archive (`seed: 3966549390`): [`prompts/novelai-v5/archive/v1-seed-3966549390-raw.png`](../prompts/novelai-v5/archive/v1-seed-3966549390-raw.png)
 - Upstream DeskFleet logos (excluded from this repo's `CC BY 4.0`): [`logo.svg`](https://github.com/yet-another-ai/deskfleet/blob/main/docs/content/public/logo.svg) · [`icon.png`](https://github.com/yet-another-ai/deskfleet/blob/main/apps/desktop/build/icon.png)
 - Chinese companion sheet: [`spec/character-spec.zh-CN.md`](character-spec.zh-CN.md)
 
@@ -32,10 +34,10 @@ She isn't military brass. At heart she is a calm, dependable independent develop
 
 | Swatch | Hex | Main Uses |
 | --- | --- | --- |
-| Snow White | `#FFFFFF` / `#FDFDFE` | Outer hair, outer fox ears, upper tail, shirt, coat lapels and folded cuffs, helm cap emblem and tie clip, over-knee socks, skirt white stripe, boot front panel |
+| Snow White | `#FFFFFF` / `#FDFDFE` | Outer hair, outer fox ears, upper tail, shirt, coat lapels and folded cuffs, helm cap emblem and tie clip, over-knee socks, skirt white stripe |
 | Sky Ice-Blue | `#9AD9FF` / `#94D4FC` | Straight knee-length trench coat, pleated skirt body, hip pouch, softer inner-hair transition |
 | Bright Azure | `#4DB5FF` / `#4FB2FA` | Inner-layer hair highlights, lower tail gradient, ice-blue eyes, lapel mic status LED |
-| Midnight Navy | `#060C25` / `#050A20` | Hairpin base, slim necktie, coat lining, fingerless gloves, utility belt, skirt bottom trim, boot side panels |
+| Midnight Navy | `#060C25` / `#050A20` | Hairpin base, slim necktie, coat lining, fingerless gloves, utility belt, skirt bottom trim, ankle boots |
 | Soft Coral-Pink | `#FF3258` (softened) | Inner fox ear fur and the tiny inner ears on her fox hairpin |
 | Silver-White | `#E6EDF5` (cool metallic silver) | Small hardware & trim accents: hairpin rim, shoulder tabs, thin cuff piping, belt and boot buckles |
 
@@ -60,7 +62,7 @@ She isn't military brass. At heart she is a calm, dependable independent develop
 ### Lower Body & Footwear
 - **Pleated skirt**: Sky ice-blue (`#9AD9FF`) pleated short skirt with a crisp white horizontal stripe near the bottom and a black/midnight-navy hem border, framed on both sides by the dark lining of her open coat.
 - **Belt & waist gear**: Black utility belt with a metal buckle, a small sky ice-blue hip pouch, a clipped access badge, and a tiny black YubiKey-style USB security key hanging from the pouch clasp.
-- **Socks & boots**: Pure-white over-knee socks with a thin ice-blue stripe at the cuff; two-tone ankle boots with dark-navy sides, an ankle buckle strap, and a single continuous pure-white panel running down the center front from the top of the boot to the toe.
+- **Socks & boots**: Pure-white over-knee socks with a thin ice-blue stripe at the cuff; solid midnight-navy ankle boots with a silver-white ankle buckle strap.
 
 ### Tail
 - **Fluffy two-tone tail**: One oversized, plush Arctic fox tail sweeping out behind her legs, blending smoothly from snow-white on top to sky ice-blue (`#9AD9FF` / `#4DB5FF`) underneath.
@@ -81,7 +83,7 @@ She isn't military brass. At heart she is a calm, dependable independent develop
 1. **Cap & helm emblems**: Mini cap sits between her ears at ~60% opacity without glow; both the cap emblem and tie clip are **pure white**.
 2. **Ears**: Bare snow-white Arctic fox ears with soft coral-pink inner fur.
 3. **Hair**: White outer hair with clearly visible **sky ice-blue inner highlights**, an ahoge, and the dark-navy fox enamel hairpin on her bangs.
-4. **Build & outfit**: **7.0-head** tall, poised older-sister frame; open **straight H-line** knee-length sky ice-blue coat (white lapels/cuffs, midnight-navy lining) over a sky ice-blue pleated skirt (white stripe + black hem) and white-front two-tone ankle boots.
+4. **Build & outfit**: **7.0-head** tall, poised older-sister frame; open **straight H-line** knee-length sky ice-blue coat (white lapels/cuffs, midnight-navy lining) over a sky ice-blue pleated skirt (white stripe + black hem) and solid midnight-navy ankle boots with silver-white ankle buckles.
 5. **Tail**: Oversized fluffy Arctic fox tail fading from snow-white on top to sky ice-blue underneath.
 
 ---
@@ -120,6 +122,6 @@ She isn't military brass. At heart she is a calm, dependable independent develop
 
 ---
 
-## 7. Concept Art Generation Notes
+## 7. Generation Recipes & Reproducibility Evals
 
-The v1 concept images in `art/concept-ai/` were generated with NovelAI Diffusion V5 Full (`seed: 3966549390`) and retouched by hand. Full prompts, sampler settings, and retouching notes live in [`prompts/novelai-v5-normal.json`](../prompts/novelai-v5-normal.json).
+Per-model prompt templates and the archived NovelAI Diffusion V5 Full v1 snapshot (`seed: 3966549390`) live under [`prompts/`](../prompts/), and the generator-agnostic reproducibility benchmark lives under [`evals/`](../evals/).
