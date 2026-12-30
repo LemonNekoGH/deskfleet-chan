@@ -34,18 +34,19 @@ palette:
   bright_azure:
     hex: "#4DB5FF"
     alt_hex: "#4FB2FA"
-    role: Inner-layer hair highlights, lower tail gradient, ice-blue eyes, lapel mic status LED
+    role: Inner-layer hair highlights, lower tail gradient, lapel mic status LED
   midnight_navy:
     hex: "#060C25"
     alt_hex: "#050A20"
     role: Fox hairpin base, slim necktie, coat inner lining, fingerless gloves, utility belt, skirt bottom hem, ankle boots
-  soft_coral_pink:
+  coral_crimson:
     hex: "#FF3258"
-    softened: true
-    role: Inner fox ear fur and tiny inner ears on the curled fox hairpin
+    alt_hex: "#E83654"
+    ear_fur_softened_hex: "#FF6B86"
+    role: Contrasting accent (~7-8%) — coral-crimson eyes, twin V-chevron stripes at the bottom tip of the navy necktie, white coat cuff piping, thin skirt pinstripe above white stripe, USB key lanyard & hip pouch tab, over-knee sock stripe, subtle boot sole welt; softened inside fox ears and hairpin inner ears
   silver_white:
     hex: "#E6EDF5"
-    role: Hairpin rim, shoulder tabs, thin cuff piping, belt and boot buckles
+    role: Hairpin rim, shoulder tabs, belt and boot buckles
 
 states:
   normal:
@@ -113,6 +114,10 @@ evaluation:
       - tag: ahoge
         min_prob: 0.25
         applies_to: all
+      - tag: red_eyes
+        alt_tags: [pink_eyes]
+        min_prob: 0.25
+        applies_to: all
       - tag: glasses
         alt_tags: [semi-rimless_eyewear, eyewear_on_head]
         min_prob: 0.30
@@ -126,7 +131,7 @@ evaluation:
         min_prob: 0.30
         applies_to: all
       - tag: necktie
-        alt_tags: [collared_shirt, shirt]
+        alt_tags: [black_necktie, collared_shirt, shirt]
         min_prob: 0.30
         applies_to: all
       - tag: fingerless_gloves
@@ -191,28 +196,28 @@ evaluation:
       weight: 1.2
       applies_to: all
     - id: glasses_and_tie
-      label: { en: "Thin half-rim AR glasses & navy tie", zh-Hans: "细半框透明眼镜 + 白衬衫深蓝细领带" }
-      question: "Is she wearing thin half-rim clear glasses along with a white collared shirt and a slim dark-navy necktie?"
-      weight: 1.0
+      label: { en: "Coral-crimson eyes, thin half-rim AR glasses & navy tie with crimson V-tip", zh-Hans: "珊瑚绯红瞳 + 细半框透明眼镜 + 深蓝细领带（尖端双珊瑚红 V 纹）" }
+      question: "Does she have calm coral-crimson eyes, thin half-rim clear glasses, a white collared shirt, and a slim dark-navy necktie accented with twin thin coral-crimson V-chevron stripes near its bottom tip?"
+      weight: 1.1
       applies_to: all
     - id: coat_h_line
-      label: { en: "Open sky-blue coat (white lapels/cuffs, navy lining)", zh-Hans: "敞穿天空冰蓝风衣（白翻领/白袖口/深蓝内衬）" }
-      question: "Is she wearing an open sky-blue trench coat with pure-white notched lapels, pure-white folded cuffs, and a dark midnight-navy inner lining?"
+      label: { en: "Open sky-blue coat (white lapels, crimson-piped cuffs, navy lining)", zh-Hans: "敞穿天空冰蓝风衣（白翻领/珊瑚红边白袖口/深蓝内衬）" }
+      question: "Is she wearing an open sky-blue trench coat with pure-white notched lapels, pure-white folded cuffs edged with thin coral-crimson piping, and a dark midnight-navy inner lining?"
       weight: 1.3
       applies_to: all
     - id: skirt_stripe_border
-      label: { en: "Sky-blue pleated skirt (white stripe + dark hem)", zh-Hans: "天空冰蓝百褶裙（白横条 + 黑/深蓝底边）" }
-      question: "Is she wearing a sky-blue pleated skirt with a distinct white horizontal stripe above a black or dark-navy bottom hem border?"
+      label: { en: "Sky-blue pleated skirt (crimson pinstripe + white stripe + dark hem)", zh-Hans: "天空冰蓝百褶裙（珊瑚红细线 + 白横条 + 黑/深蓝底边）" }
+      question: "Is she wearing a sky-blue pleated skirt with a thin coral-crimson pinstripe directly above a white horizontal stripe and a black or dark-navy bottom hem border?"
       weight: 1.1
       applies_to: [normal-standing, working-screen, flustered-warning]
     - id: waist_pouch_usb_key
-      label: { en: "Hip pouch & hanging USB security key", zh-Hans: "黑色腰带 + 冰蓝腰包 + USB 安全密钥挂件" }
-      question: "Does her black waist belt carry a small sky-blue hip pouch and a tiny black USB security key charm?"
+      label: { en: "Hip pouch (crimson tab) & USB key on crimson lanyard", zh-Hans: "黑色腰带 + 冰蓝腰包（红标）+ 珊瑚红挂绳 USB 安全密钥" }
+      question: "Does her black waist belt carry a small sky-blue hip pouch with a small coral-crimson tab and a tiny black USB security key charm hanging on a coral-crimson lanyard?"
       weight: 0.9
       applies_to: [normal-standing, working-screen, flustered-warning]
     - id: boots_and_tail
-      label: { en: "Midnight-navy ankle boots & white-to-blue fluffy tail", zh-Hans: "纯午夜深蓝短靴（银白扣带）+ 上白下冰蓝大狐尾" }
-      question: "Is she wearing solid dark midnight-navy ankle boots with a silver-white ankle buckle strap, plus a large fluffy fox tail blending from white to sky-blue?"
+      label: { en: "Crimson-striped socks, midnight-navy boots & white-to-blue tail", zh-Hans: "珊瑚红边白过膝袜 + 午夜深蓝短靴（红沿边/银扣）+ 上白下冰蓝大狐尾" }
+      question: "Is she wearing white over-knee socks with a coral-crimson top stripe, solid dark midnight-navy ankle boots with silver-white ankle buckle straps and subtle coral-crimson sole welt, plus a large fluffy fox tail blending from white to sky-blue?"
       weight: 1.2
       applies_to: [normal-standing, flustered-warning]
     - id: state_specific_rule

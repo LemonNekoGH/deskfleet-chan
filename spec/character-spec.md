@@ -36,10 +36,10 @@ She isn't military brass. At heart she is a calm, dependable independent develop
 | --- | --- | --- |
 | Snow White | `#FFFFFF` / `#FDFDFE` | Outer hair, outer fox ears, upper tail, shirt, coat lapels and folded cuffs, helm cap emblem and tie clip, over-knee socks, skirt white stripe |
 | Sky Ice-Blue | `#9AD9FF` / `#94D4FC` | Straight knee-length trench coat, pleated skirt body, hip pouch, softer inner-hair transition |
-| Bright Azure | `#4DB5FF` / `#4FB2FA` | Inner-layer hair highlights, lower tail gradient, ice-blue eyes, lapel mic status LED |
+| Bright Azure | `#4DB5FF` / `#4FB2FA` | Inner-layer hair highlights, lower tail gradient, lapel mic status LED |
 | Midnight Navy | `#060C25` / `#050A20` | Hairpin base, slim necktie, coat lining, fingerless gloves, utility belt, skirt bottom trim, ankle boots |
-| Soft Coral-Pink | `#FF3258` (softened) | Inner fox ear fur and the tiny inner ears on her fox hairpin |
-| Silver-White | `#E6EDF5` (cool metallic silver) | Small hardware & trim accents: hairpin rim, shoulder tabs, thin cuff piping, belt and boot buckles |
+| Coral Crimson *(contrast accent)* | `#FF3258` / `#E83654` (softened `#FF6B86` in ears) | Primary contrasting accent (~7–8%): coral-crimson eyes, twin V-chevron stripes at the bottom tip of the navy necktie, white coat cuff piping, thin skirt pinstripe above the white stripe, USB key lanyard & hip pouch accent tab, over-knee sock cuff stripe, subtle boot sole welt; softened inside fox ears and hairpin inner ears |
+| Silver-White | `#E6EDF5` (cool metallic silver) | Small hardware accents: hairpin rim, shoulder tabs, belt and boot buckles |
 
 ---
 
@@ -48,21 +48,21 @@ She isn't military brass. At heart she is a calm, dependable independent develop
 ### Head & Face
 - **Species & ears**: Arctic fox girl. Medium-sized, plush triangular snow-white fox ears with soft coral-pink inner fur; ears stay bare with no headphones or ear accessories.
 - **Hair**: Long snow-white hair with an ahoge on top and bright sky ice-blue inner highlights framing her cheeks and neck.
-- **Eyes & expression**: Calm, slightly slender ice-blue eyes and an easy, composed smile.
+- **Eyes & expression**: Calm, slightly slender **coral-crimson eyes** (`#E83654` / `#FF3258`) and an easy, composed smile.
 - **Semi-transparent mini captain's cap**: A small naval captain's cap perched between her ears, with a pale ice-blue crown, dark-navy band and visor, and a pure-white eight-spoke ship's wheel emblem. Because it is projected over from the real physical cap sitting back at home, it looks like an ordinary cap rather than a glowing hologram, just intangible (a hand passes right through it). Draw it with normal lineart and cel shading at roughly **55–65% opacity** with no glow, letting her white hair, ahoge, and ear outlines show faintly underneath.
 - **Logo hairpin**: A small enamel hairclip on one side of her bangs: rounded dark-navy square with thin silver-white trim and DeskFleet's curled Arctic fox motif.
 - **Glasses**: Thin, lightweight half-rim clear AR glasses.
 
 ### Upper Body
-- **Open straight knee-length trench coat (H-line)**: Sky ice-blue (`#9AD9FF`) H-line coat ending around the knee, with pure-white notched lapels, pure-white folded cuffs (edged with thin silver-white piping), a dark midnight-navy lining, and simple silver-white shoulder tabs. Worn open with clean, straight tailoring.
+- **Open straight knee-length trench coat (H-line)**: Sky ice-blue (`#9AD9FF`) H-line coat ending around the knee, with pure-white notched lapels, pure-white folded cuffs accented with a thin **coral-crimson piping band** (`#FF3258`), a dark midnight-navy lining, and simple silver-white shoulder tabs. Worn open with clean, straight tailoring.
 - **Wireless lapel mic**: A tiny matte-black/navy clip-on mic on her white lapel with a small ice-blue LED dot.
-- **Shirt & tie**: Crisp white collared shirt with a slim midnight-navy necktie and a pure-white miniature ship's wheel tie clip (matching the cap emblem).
+- **Shirt & tie**: Crisp white collared shirt with a slim **midnight-navy necktie** accented near its pointed bottom tip with **twin thin coral-crimson V-chevron stripes** (`#FF3258`), plus a pure-white miniature ship's wheel tie clip (matching the cap emblem).
 - **Hands**: Black fingerless gloves, bare wrists.
 
 ### Lower Body & Footwear
-- **Pleated skirt**: Sky ice-blue (`#9AD9FF`) pleated short skirt with a crisp white horizontal stripe near the bottom and a black/midnight-navy hem border, framed on both sides by the dark lining of her open coat.
-- **Belt & waist gear**: Black utility belt with a metal buckle, a small sky ice-blue hip pouch, a clipped access badge, and a tiny black YubiKey-style USB security key hanging from the pouch clasp.
-- **Socks & boots**: Pure-white over-knee socks with a thin ice-blue stripe at the cuff; solid midnight-navy ankle boots with a silver-white ankle buckle strap.
+- **Pleated skirt**: Sky ice-blue (`#9AD9FF`) pleated short skirt with a thin **coral-crimson pinstripe** (`#FF3258`) directly above a crisp white horizontal stripe and a black/midnight-navy hem border, framed on both sides by the dark lining of her open coat.
+- **Belt & waist gear**: Black utility belt with a metal buckle, a small sky ice-blue hip pouch with a small **coral-crimson woven accent tab**, a clipped access badge, and a tiny black YubiKey-style USB security key hanging on a **coral-crimson lanyard strap** from the pouch/belt clasp.
+- **Socks & boots**: Pure-white over-knee socks with a crisp **coral-crimson stripe** (`#FF3258`) at the cuff; solid midnight-navy ankle boots with a silver-white ankle buckle strap and a subtle thin **coral-crimson sole welt**.
 
 ### Tail
 - **Fluffy two-tone tail**: One oversized, plush Arctic fox tail sweeping out behind her legs, blending smoothly from snow-white on top to sky ice-blue (`#9AD9FF` / `#4DB5FF`) underneath.
@@ -82,8 +82,8 @@ She isn't military brass. At heart she is a calm, dependable independent develop
 ### Key Details to Check
 1. **Cap & helm emblems**: Mini cap sits between her ears at ~60% opacity without glow; both the cap emblem and tie clip are **pure white**.
 2. **Ears**: Bare snow-white Arctic fox ears with soft coral-pink inner fur.
-3. **Hair**: White outer hair with clearly visible **sky ice-blue inner highlights**, an ahoge, and the dark-navy fox enamel hairpin on her bangs.
-4. **Build & outfit**: **7.0-head** tall, poised older-sister frame; open **straight H-line** knee-length sky ice-blue coat (white lapels/cuffs, midnight-navy lining) over a sky ice-blue pleated skirt (white stripe + black hem) and solid midnight-navy ankle boots with silver-white ankle buckles.
+3. **Hair & eyes**: White outer hair with clearly visible **sky ice-blue inner highlights**, an ahoge, dark-navy fox enamel hairpin on her bangs, and calm **coral-crimson eyes** (`#E83654` / `#FF3258`).
+4. **Build, outfit & contrast accents**: **7.0-head** tall, poised older-sister frame; open **straight H-line** knee-length sky ice-blue coat (white lapels, white cuffs with thin coral-crimson piping, midnight-navy lining) over a crisp white shirt, slim **midnight-navy necktie** (pure-white helm tie clip + twin coral-crimson V-chevron stripes at the tip), sky ice-blue pleated skirt (thin coral-crimson pinstripe + white stripe + black hem), coral-crimson USB lanyard & pouch tab, white over-knee socks with coral-crimson cuff stripe, and solid midnight-navy ankle boots (silver-white ankle buckles + subtle coral-crimson sole welt).
 5. **Tail**: Oversized fluffy Arctic fox tail fading from snow-white on top to sky ice-blue underneath.
 
 ---
@@ -95,7 +95,7 @@ She isn't military brass. At heart she is a calm, dependable independent develop
   - **Normal**: Standing calmly against a plain `#FFFFFF` background with no floating screens; her translucent mini cap looks crisp and steady in pale ice-blue and dark navy.
   - **Working**: Adds the single 45-degree curved translucent AR screen facing her.
   - **Flustered / Warning**: A rare slightly flustered expression; the semi-transparent mini cap turns fainter, loses a bit of poise, and shifts toward a soft **warning amber/yellow tint**.
-- **Chibi guidelines**: Keep the big fox ears, semi-transparent mini cap (pale ice-blue normally, faint amber for warnings), white hair with ice-blue inner layer, fox hairpin, thin glasses, open coat over pleated skirt silhouette, and huge fluffy two-tone tail. Small hardware like the tie clip and waist charms can be simplified.
+- **Chibi guidelines**: Keep the big fox ears, semi-transparent mini cap (pale ice-blue normally, faint amber for warnings), white hair with ice-blue inner layer, calm coral-crimson eyes, fox hairpin, thin glasses, midnight-navy necktie (with small coral-crimson tip accent), open coat over pleated skirt silhouette with coral-crimson trim cues, and huge fluffy two-tone tail. Small hardware like the tie clip and waist charms can be simplified.
 
 ---
 

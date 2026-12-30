@@ -4,7 +4,7 @@
     DeskFleet-chan Canonical Color Palette (v1)
   </text>
   <text x="28" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#475569">
-    Eyedropper-ready pure swatches (no JPEG compression noise) · Sampled from upstream DeskFleet Arctic Fox logo + silver-white hardware
+    Eyedropper-ready pure swatches (no JPEG compression noise) · Upstream DeskFleet Arctic Fox palette with coral-crimson contrast accents
   </text>
 
   <!-- 1. Snow White -->
@@ -28,7 +28,7 @@
     <rect width="132" height="104" rx="8" fill="#4DB5FF" stroke="#369EE8" stroke-width="1" />
     <text x="0" y="124" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Bright Azure</text>
     <text x="0" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#334155">#4DB5FF</text>
-    <text x="0" y="158" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748B">Inner hair, lower tail, eyes</text>
+    <text x="0" y="158" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748B">Inner hair, lower tail, LED</text>
   </g>
 
   <!-- 4. Midnight Navy -->
@@ -39,13 +39,14 @@
     <text x="0" y="158" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748B">Lining, tie, gloves, boots</text>
   </g>
 
-  <!-- 5. Soft Coral-Pink -->
+  <!-- 5. Coral Crimson (Contrast Accent) -->
   <g transform="translate(612, 78)">
-    <rect width="132" height="104" rx="8" fill="#FF6B86" />
-    <rect x="86" y="8" width="38" height="24" rx="4" fill="#FF3258" />
-    <text x="0" y="124" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Soft Coral-Pink</text>
-    <text x="0" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#334155">#FF3258 (softened)</text>
-    <text x="0" y="158" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748B">Inner fox ear fur only</text>
+    <rect width="132" height="104" rx="8" fill="#FF3258" />
+    <rect x="86" y="8" width="38" height="22" rx="4" fill="#E83654" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.45" />
+    <rect x="86" y="36" width="38" height="22" rx="4" fill="#FF6B86" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.45" />
+    <text x="0" y="124" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Coral Crimson</text>
+    <text x="0" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#334155">#FF3258 / #E83654</text>
+    <text x="0" y="158" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748B">Eyes, trim, tie tip, ears</text>
   </g>
 
   <!-- 6. Silver-White -->
@@ -53,6 +54,6 @@
     <rect width="114" height="104" rx="8" fill="#E6EDF5" stroke="#CBD5E1" stroke-width="1.5" />
     <text x="0" y="124" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Silver-White</text>
     <text x="0" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#334155">#E6EDF5</text>
-    <text x="0" y="158" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748B">Hardware &amp; cuff trim</text>
+    <text x="0" y="158" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748B">Buckles, tabs, rim</text>
   </g>
 </svg>
