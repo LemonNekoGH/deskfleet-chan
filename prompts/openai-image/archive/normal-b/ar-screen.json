@@ -1,0 +1,17 @@
+{
+  "generator": "OpenAI image_gen",
+  "transparent_background": true,
+  "prompt": "An isolated panoramic AR terminal screen overlay asset for a cel shaded anime visual novel sprite, true transparent background. ONLY a single continuous thin curved frameless glass display, no person, no background, no environment. Very wide horizontal approximately 3:1 aspect ratio. This is a gently cylindrical 45 degree arc display, NOT a flat rectangle. Seen from the outside of the curve, its middle bulges toward us slightly and ends recede, camera just above it, so both top and bottom edges bow DOWN noticeably at the middle like a very shallow U. The right end is slightly taller/nearer than the left. Show entire display including all corners. Extremely light airy, optically clear translucent pale icy cyan-blue tinted pane with crisp very thin azure contours and simple softly rounded corners. Clean flat color anime vector art, no glow or bloom. A refined minimal functional developer workspace in the glass, visually readable in miniature: thin title strip with small red and blue indicators, three internal sections separated by hairline vertical rules following the curvature: a narrow list of four active machine nodes with tiny status dots; central larger minimalist code editor with neatly indented short lines of syntax in midnight navy, azure, a few coral red highlights; right section dark translucent marine-blue terminal pane with a few simple light lines of monospace command output. Use generic short terminal commands, code and tiny marks. Content in normal reading direction. Preserve lots of empty breathing room, no large labels, no logos, no decoration, no military motifs, no other floating elements, no chassis, no stands, no dangling fragments. Avoid any black backdrop or solid backdrop, empty space beyond this one shape is 100% alpha transparent.",
+  "registration": {
+    "canvas": [
+      832,
+      1248
+    ],
+    "width": 734,
+    "height": 320,
+    "left": 30,
+    "top": 165,
+    "flip_horizontal": true,
+    "notes": "Adjust opacity and color before scaling. Use the registered overlay for the final composite."
+  }
+}

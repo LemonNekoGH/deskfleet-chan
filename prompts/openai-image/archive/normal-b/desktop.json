@@ -1,0 +1,18 @@
+{
+  "generator": "OpenAI image_gen",
+  "prompt": "Create a single straight-on, flat, borderless computer desktop screenshot illustration, ultra wide 3:1 landscape, as a texture to be mapped into a small anime AR screen. Fill every pixel with the desktop from edge to edge. No hardware or surrounding environment, no people. Generic unbranded desktop operating system in clean minimal flat shapes, no corporate logos. Make the WALLPAPER the focus: luminous rich azure blue summer sky with two or three very distinct big billowing fluffy white cumulus clouds with pale ice-blue shadows, anime cel-shaded, like the view from an airplane; ONLY BLUE SKY AND WHITE CLOUDS, no ocean, no mountains, no buildings or ground. Wispy white diagonal contrail. Keep at least 70% of the sky visible. UI is designed to be legible when reduced to a tiny sprite. A single slender column of THREE large simple recognizable desktop shortcut icons against the sky along the left edge: small monitor, golden folder, document. No captions. On the right half at 65 percent width, one small open floating file manager window, about 26% of the desktop width and 45% of the screen height: white rounded rectangle with thin navy lineart, pale blue titlebar, sidebar and row of 3 yellow folder icons, tiny white mouse pointer with navy outline just over one folder. No text. Thin translucent midnight navy taskbar spanning the whole bottom edge with a few colorful generic app icons in the middle and tiny status symbols on right. Everything crisp, tidy, simple, graphic, beautifully drawn. This is the desktop content itself, not a computer monitor or physical device; no perspective, no curvature, no black borders, no letters, no watermarks.",
+  "transparent_background": false,
+  "base_panel": "ar-screen.png",
+  "registration": {
+    "canvas": [
+      832,
+      1248
+    ],
+    "left": 30,
+    "top": 172,
+    "width": 734,
+    "height": 320,
+    "flip_horizontal": true,
+    "notes": "Map the desktop over columns 472–1580 in the source screen. Follow the curved title strip and lower screen edge, vary the opacity of the wallpaper and controls, and mirror the complete panel to face the character."
+  }
+}

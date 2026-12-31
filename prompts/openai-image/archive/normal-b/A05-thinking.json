@@ -1,0 +1,33 @@
+{
+  "generator": "OpenAI image_gen",
+  "mode": "edit",
+  "prompt": "Precisely edit the input square sprite of an adult arctic fox engineer in anime visual novel style. Change only the ONE arm on the viewer's RIGHT, currently hanging straight down, into a classic quiet THINKING pose. Her left elbow bends close to her waist. Her forearm rises diagonally inward until her gloved hand lightly cups the underside of her chin. Her relaxed bent index finger lies alongside the lower jaw below the corner of her mouth, thumb supports the chin, other fingers naturally curled. Clear contact with the chin. Keep the lips, nose, glasses and both eyes visible. She looks down thoughtfully, completely absorbed in a problem. Preserve the exact same black fingerless glove with exposed pale fingertips, bare wrist, broad folded white cuff edged with one fine coral stripe on her long sky ice-blue sleeve. Erase the old hanging arm and fill in the hair and coat underneath. Just two arms total. The other arm, on viewer's left, remains EXACTLY AS IS with hand in the pocket. Keep the head and body exactly where they are. Preserve her existing downward gaze, expression, face shape, hair strands, hat and ears, clothing, waist gear and silhouette. No screens, no props, no text, flat white background, fine dark contours and simple crisp cel shading matching the source. Keep the same square thigh-up composition, same proportions, same boundaries, same scale.",
+  "transparent_background": false,
+  "source": {
+    "base": "art/concept-ai/normal-standing.jpg",
+    "layers": [
+      "art/concept-ai/normal-b/layers/A05-downcast.png",
+      "art/concept-ai/normal-b/layers/A05-mouth.png"
+    ],
+    "crop": [
+      0,
+      0,
+      832,
+      832
+    ]
+  },
+  "registration": {
+    "canvas": [
+      832,
+      1248
+    ],
+    "resize": [
+      832,
+      832
+    ],
+    "alignment": "Shift left by one pixel below row 766, interpolating from zero offset at row 718. Place at the top left.",
+    "mask_blur_sigma": 1.2,
+    "output": "art/concept-ai/normal-b/layers/P07.png",
+    "mask_path": "M367 252 L387 248 L410 249 L427 244 L437 250 L439 271 L465 270 L516 272 L736 437 L742 768 L645 802 L488 802 L469 625 L455 493 L433 476 L405 475 L399 427 L382 386 L374 337 L365 312 L368 302 Z"
+  }
+}
