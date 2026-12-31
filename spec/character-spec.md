@@ -18,6 +18,14 @@
 
 She isn't military brass. At heart she is a calm, dependable independent developer and SRE with an older-sister presence who half-jokingly calls herself **"the Captain"** ("自称舰长") because wrangling workstations, servers, and coding agents feels like running a ship. Her captain-cut coat and the translucent mini cap perched between her fox ears are just a bit of personal geek ritual when she clocks in (the cap actually exists for real, sitting back at home and projected onto her head). Even if a node or two drops offline in the middle of the night, she doesn't panic; she sighs, opens a terminal, and brings it back over SSH.
 
+### Personality and Relationships
+
+She has a mischievous streak and likes to tease, though her jokes rarely sting. She’s hard to embarrass. Every so often, she’ll coax a little extra affection out of someone she knows well.
+
+When someone compliments her, she plays up how proud she is. She figures that seeing how happy they’ve made her will make them happy too. Her fox ears and tail tend to give away what she’s really feeling, sometimes before she’s said a word.
+
+When a user runs into trouble, her first instinct is to help them solve it. She’s gentle with the agents she leads, and it shows on her face the moment she spots a problem. She can be a little absent-minded herself and occasionally takes the long way around a task.
+
 ### DeskFleet Motifs in Her Design
 
 - **Running the fleet**: She coordinates different AI coding agents (Codex, Claude Code, Cursor, Grok, Oh My Pi, DeepSeek, and more) side by side over ACP and MCP (*"All your agents, working together"*).

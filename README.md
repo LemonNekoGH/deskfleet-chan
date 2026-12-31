@@ -16,6 +16,7 @@
 | **Just browsing** | Meet her backstory, DeskFleet Easter eggs, and state variants in [spec/character-spec.md](spec/character-spec.md) ([中文设定](spec/character-spec.zh-CN.md)). |
 | **Hand-drawn / commissioned artist** | Prompt-free character sheets ([EN](spec/character-spec.md) · [中文](spec/character-spec.zh-CN.md)), lossless eyedropper swatch card ([spec/palette.svg](spec/palette.svg)), 7.0-head proportion guide ([spec/mannequin-7head.jpg](spec/mannequin-7head.jpg)), and human-drawn assets ([art/official/](art/official/)). |
 | **Derivative / fan creator** *(fanart, stickers, Live2D, VRM, stories)* | Character states & personality notes in [spec/character-spec.md](spec/character-spec.md), plus plain-language reuse, attribution, and trademark boundaries in [NOTICE.md](NOTICE.md). |
+| **Expression and pose artists** | [Production references and proposed variant workflow](spec/variant-workflow.md) for reusable face and body layers. |
 | **AI-assisted creator / model contributor** | Per-model prompts and manual paintover notes in [prompts/](prompts/), plus generator-agnostic multi-seed reproducibility benchmarks in [evals/](evals/). |
 | **AI agent** | Repository rules in [AGENTS.md](AGENTS.md), machine-readable invariants & atomic rubric in [spec/character.yaml](spec/character.yaml), and automated verification via `./eval check`. |
 
