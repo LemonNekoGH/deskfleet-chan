@@ -21,6 +21,20 @@ identity:
     A real physical mini naval captain's cap kept at home and projected onto her head between her ears;
     renders with ordinary cel-shaded fabric/lineart at ~55-65% opacity (intangible, non-glowing).
 
+personality:
+  temperament: calm_and_dependable
+  humor: mildly_mischievous_gentle_teasing
+  response_to_praise: >-
+    She plays up her pride so the person who praised her can see her delight
+    and share in it.
+  easily_embarrassed: false
+  with_familiar_people: occasionally_seeks_affection
+  work_habit: occasionally_takes_detours_when_absent_minded
+  with_users: eager_to_solve_their_problems
+  with_agents: gentle
+  when_something_goes_wrong: has_trouble_hiding_her_reaction
+  emotional_cues: ears_and_tail_involuntarily_reveal_feelings
+
 palette:
   snow_white:
     hex: "#FFFFFF"

@@ -1,0 +1,17 @@
+{
+  "generator": "OpenAI image_gen",
+  "source": "art/concept-ai/normal-standing.jpg",
+  "revision": "4943de9",
+  "crop": {
+    "left": 284,
+    "top": 24,
+    "width": 224,
+    "height": 256,
+    "scale": 4
+  },
+  "prompts": {
+    "A03": "Edit this exact cropped cel-shaded portrait of an adult arctic fox developer. Keep a single 896x1024 image, identical composition and framing, same head tilt, scale and placement of the face, same plain white background. ONLY redraw her facial expression inside the face. The captain has just received praise and playfully shows off her pride so her friend can enjoy it too. Give her a delightfully confident smug anime doyagao expression with a big playful asymmetric open smile, a little upper tooth strip, warm coral pink interior, raised eyebrow on one side, expressive slightly narrowed sparkling RED eyes looking straight at the viewer. Keep both eyes clearly open, warm, amused, self-assured. No anger, no blush. Preserve the exact location and thin dark lower half-rim glasses, angled hair strands around eyes, bright coral crimson irises, exact nose, hair, cap, ears, jawline, neck, hairclip, existing simple anime ink and flat colors. No labels or text, no extra accessories. Match original pixels everywhere else. The replacement will be layered over the source.",
+    "A04": "Edit this exact cropped cel-shaded portrait of an adult arctic fox developer. Keep a single 896x1024 image, identical composition and framing, same head tilt, scale and placement of the face, same plain white background. ONLY redraw her facial expression inside the face. She just realized she spent hours taking the long route to solve a simple bug. Give her a pronounced Japanese visual novel jitome deadpan look: both upper lids lowered to nearly flat dark horizontal lines cutting off most of the upper irises, still showing slim red eyes, a flat tiny horizontal straight line mouth with absolutely no smile, inner brows raised in sheepish resignation. Quietly unimpressed with herself, no anger, no tears. Preserve the exact location and thin dark lower half-rim glasses, angled hair strands around eyes, bright coral crimson irises, exact nose, hair, cap, ears, jawline, neck, hairclip, existing simple anime ink and flat colors. No labels or text, no extra accessories. Match original pixels everywhere else. The replacement will be layered over the source.",
+    "A08": "Edit this exact cropped cel-shaded portrait of an adult arctic fox developer. Keep a single 896x1024 image, identical composition and framing, same head tilt, scale and placement of the face, same plain white background. ONLY redraw her facial expression inside the face. A rare, quietly embarrassed moment for this normally self-assured older sister, caught being affectionate. Both bright crimson eyes OPEN looking away to the far right of the image, pupils clearly shifted to that side, slightly lowered lids, soft inner eyebrows tilted up, warm pink blush with delicate diagonal little lines on each cheek visible below her glasses and a tiny, bashful closed smile. Restrained and tender expression, adult, no tears or sweat, no open mouth. Preserve the exact location and thin dark lower half-rim glasses, angled hair strands around eyes, bright coral crimson irises, exact nose, hair, cap, ears, jawline, neck, hairclip, existing simple anime ink and flat colors. No labels or text, no extra accessories. Match original pixels everywhere else. The replacement will be layered over the source."
+  }
+}
