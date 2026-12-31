@@ -48,6 +48,7 @@ When a user runs into trouble, her first instinct is to help them solve it. Sheâ
 | Midnight Navy | `#060C25` / `#050A20` | Hairpin base, slim necktie, coat lining, fingerless gloves, utility belt, skirt bottom trim, ankle boots |
 | Coral Crimson *(contrast accent)* | `#FF3258` / `#E83654` (softened `#FF6B86` in ears) | Primary contrasting accent (~7â€“8%): coral-crimson eyes, twin V-chevron stripes at the bottom tip of the navy necktie, white coat cuff piping, thin skirt pinstripe above the white stripe, USB key lanyard & hip pouch accent tab, over-knee sock cuff stripe, subtle boot sole welt; softened inside fox ears and hairpin inner ears |
 | Silver-White | `#E6EDF5` (cool metallic silver) | Small hardware accents: hairpin rim, shoulder tabs, belt and boot buckles |
+| Warning Amber | `#FFAC50` | Projected cap crown during a warning |
 
 ---
 
@@ -102,12 +103,14 @@ When a user runs into trouble, her first instinct is to help them solve it. Sheâ
 - **State variants**:
   - **Normal**: Standing calmly against a plain `#FFFFFF` background with no floating screens; her translucent mini cap looks crisp and steady in pale ice-blue and dark navy.
   - **Working**: Adds the single 45-degree curved translucent AR screen facing her.
-  - **Flustered / Warning**: A rare slightly flustered expression; the semi-transparent mini cap turns fainter, loses a bit of poise, and shifts toward a soft **warning amber/yellow tint**.
-- **Chibi guidelines**: Keep the big fox ears, semi-transparent mini cap (pale ice-blue normally, faint amber for warnings), white hair with ice-blue inner layer, calm coral-crimson eyes, fox hairpin, thin glasses, midnight-navy necktie (with small coral-crimson tip accent), open coat over pleated skirt silhouette with coral-crimson trim cues, and huge fluffy two-tone tail. Small hardware like the tie clip and waist charms can be simplified.
+  - **Flustered / Warning**: She looks briefly flustered. Only the pale crown of her translucent cap turns amber. The band and visor stay dark navy and the helm stays white. In [A07 at work](../art/concept-ai/normal-c/A07-machine-reaction.png), the remote desktop fades to translucent black and displays **MACHINE OFFLINE**.
+- **Chibi guidelines**: Keep the big fox ears, semi-transparent mini cap (pale ice-blue normally, amber crown for warnings), white hair with ice-blue inner layer, calm coral-crimson eyes, fox hairpin, thin glasses, midnight-navy necktie (with small coral-crimson tip accent), open coat over pleated skirt silhouette with coral-crimson trim cues, and huge fluffy two-tone tail. Small hardware like the tie clip and waist charms can be simplified.
 
 ---
 
 ## 6. Proportion & Style References
+
+- [Fox ear posture references](variant-workflow.md#fox-ear-posture-references) â€” red fox greetings, Arctic fox body language and the sideways ears in A11.
 
 ### Body Proportions (7.0 Heads)
 - Proportion mannequin: [`spec/mannequin-7head.jpg`](mannequin-7head.jpg) (head unit `0â€“1.0`, boot heels on `7.0`).

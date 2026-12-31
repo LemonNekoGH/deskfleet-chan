@@ -1,0 +1,5 @@
+{
+  "generator": "OpenAI image_gen",
+  "transparent_background": false,
+  "prompt": "Create only a flat, edge-to-edge digital display texture, landscape 3:2 aspect ratio, for a remote machine connection error. Absolutely uniform solid pure black #000000 background across entire canvas. Center a compact, simple amber-orange #FFAD50 warning triangle icon containing a black exclamation mark, with a little rounding on the corners. Icon should be about 15 percent of the canvas width. Directly below, separated by a modest gap, set one single horizontal line of large, heavy, very legible white uppercase monospaced sans-serif text reading exactly \"MACHINE OFFLINE\" (without quotes). The entire text line should occupy about 77% of the width. Center the overall stack both vertically and horizontally. Precise, sharp, flat vector-like typography. Regular orientation, no perspective. No other words, no additional elements, no gradient, no glow, no cursor, no bezel, no borders, no monitor mockup or illustration."
+}

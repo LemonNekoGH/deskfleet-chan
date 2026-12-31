@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
-  <rect width="900" height="260" fill="#F8FAFC" rx="12" />
+<svg xmlns="http://www.w3.org/2000/svg" width="1046" height="260" viewBox="0 0 1046 260">
+  <rect width="1046" height="260" fill="#F8FAFC" rx="12" />
   <text x="28" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#060C25">
     DeskFleet-chan Canonical Color Palette (v1)
   </text>
@@ -55,5 +55,12 @@
     <text x="0" y="124" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Silver-White</text>
     <text x="0" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#334155">#E6EDF5</text>
     <text x="0" y="158" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748B">Buckles, tabs, rim</text>
+  </g>
+  <!-- 7. Warning Amber -->
+  <g transform="translate(886, 78)">
+    <rect width="132" height="104" rx="8" fill="#FFAC50" />
+    <text x="0" y="124" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Warning Amber</text>
+    <text x="0" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#334155">#FFAC50</text>
+    <text x="0" y="158" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#64748B">Cap crown on alert</text>
   </g>
 </svg>

@@ -11,6 +11,15 @@ Start with the [approved standing illustration](../art/concept-ai/normal-standin
 | [Famitsu — Persona 3 Reload developer interview](https://www.famitsu.com/news/202310/05319339.html) (Japanese) | Dialogue bust illustrations change color slightly with scene lighting. | Review expressions at dialogue size. Keep scene lighting separate from the canonical colors. |
 | [NovelAI — Inpainting](https://docs.novelai.net/en/image/inpaint/) | A mask selects an area to regenerate within an existing image. | Generate candidates in context, then composite only the accepted pixels onto the base. |
 
+### Fox ear posture references
+
+| Source | Observed context | Drawing cue |
+| --- | --- | --- |
+| Laura Kiiroja (2014), [The Zoosemiotics of Socialization](https://dspace.ut.ee/server/api/core/bitstreams/0190abae-12ff-4f2b-98a9-97ff93192105/content#page=63), University of Tartu master's thesis, footnote 17 | The red fox greeting description includes “airplane ears” held roughly horizontal, a lowered body and a wagging tail. | For a warm welcome, try sideways ears with a soft smile and a tail wag. |
+| Cecilia Kullberg and Anders Angerbjörn (1992), [Social Behaviour and Cooperative Breeding in Arctic Foxes](https://doi.org/10.1111/j.1439-0310.1992.tb00843.x), *Ethology* 90, [Methods, p. 324](https://www.researchgate.net/publication/230187915_Social_Behaviour_and_Cooperative_Breeding_in_Arctic_Foxes_Alopex_lagopus_L_in_a_Semi-natural_Environment) | The researchers describe flattened ears together with a crouch, lowered head and low tail in submissive Arctic foxes. | Read the ears alongside the head, shoulders and tail. |
+
+In [A11](../art/concept-ai/normal-d/alternates.png), the captain stays upright, plants both hands on her hips and pouts. We use the sideways ears to exaggerate her mild exasperation. That emotion is a character choice.
+
 ## Proposed workflow
 
 1. Decode the 832 × 1248 JPEG once and use a lossless working copy. Record the source revision, canvas size and crop origin in pixels from the top left. Keep the original untouched.

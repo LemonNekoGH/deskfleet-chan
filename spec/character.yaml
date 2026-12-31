@@ -61,6 +61,9 @@ palette:
   silver_white:
     hex: "#E6EDF5"
     role: Hairpin rim, shoulder tabs, belt and boot buckles
+  warning_amber:
+    hex: "#FFAC50"
+    role: Projected cap crown during a warning
 
 states:
   normal:
@@ -73,7 +76,7 @@ states:
     interaction: hands_free_via_ar_glasses_and_lapel_mic
   warning:
     expression: slightly_flustered
-    cap_appearance: fainter_translucent_with_subtle_amber_yellow_tint
+    cap_appearance: translucent_amber_crown_only_navy_band_and_visor_white_helm
   idle:
     pose: curled_asleep_inside_oversized_arctic_fox_tail
 
@@ -93,7 +96,7 @@ scenarios:
   flustered-warning:
     state: warning
     framing: full_body
-    description: Node-offline warning state with a subtle flustered expression and amber-tinted translucent mini cap.
+    description: Node-offline warning state with a subtle flustered expression and translucent mini cap with an amber crown, navy band and visor, and white helm.
 
 seeds:
   smoke: [1001, 1002, 1003, 1004]
@@ -235,11 +238,11 @@ evaluation:
       weight: 1.2
       applies_to: [normal-standing, flustered-warning]
     - id: state_specific_rule
-      label: { en: "Scenario state accuracy", zh-Hans: "当前状态特征准确（日常无屏 / 工作曲面屏免提 / 告警帽泛琥珀黄）" }
+      label: { en: "Scenario state accuracy", zh-Hans: "当前状态特征准确（日常无屏 / 工作曲面屏免提 / 告警时仅帽顶变橙）" }
       question_by_scenario:
         normal-standing: "Is the background plain white without any floating hologram screens or smartphones?"
         upper-portrait: "Is the background plain white without any floating hologram screens, showing her white ship's wheel tie clip or lapel mic clearly?"
         working-screen: "Is there a curved translucent floating screen facing her while her hands remain relaxed (not poking the screen with one index finger)?"
-        flustered-warning: "Does she show a slightly flustered expression while her semi-transparent mini captain's cap takes on a faint amber-yellow warning tint?"
+        flustered-warning: "Does she show a slightly flustered expression with an amber crown, dark navy band and visor, and white helm on her translucent cap?"
       weight: 1.1
       applies_to: all
