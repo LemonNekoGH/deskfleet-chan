@@ -28,12 +28,12 @@
       "negative_append": "pointing, poking, index finger raised, speech bubble"
     },
     "flustered-warning": {
-      "description": "Node-offline warning state: subtle flustered expression and fainter amber-tinted translucent mini captain's cap.",
+      "description": "Node-offline warning state: subtle flustered expression and translucent mini captain's cap with an amber crown, dark navy band and visor, and white helm.",
       "state": "warning",
       "width": 832,
       "height": 1216,
       "base_caption": "1girl, solo, full body, standing, simple background, white background, crisp cel shading, clean anime lineart, bright clean lighting, three-quarter view",
-      "character_state_append": "1.2::slightly flustered expression, sweatdrop, wry troubled smile ::, 1.3::faint semi-transparent mini naval captain's cap seated between fox ears with subtle amber yellow warning tint, translucent cap, white ahoge and ear outlines visible through cap, no neon glow ::, tail curving out behind legs",
+      "character_state_append": "1.2::slightly flustered expression, sweatdrop, wry troubled smile ::, 1.3::semi-transparent mini naval captain's cap seated between fox ears, amber orange crown only, dark navy band and visor, pure white ship wheel emblem, white ahoge and ear outlines visible through cap, no neon glow ::, tail curving out behind legs",
       "negative_append": "floating screen, hologram window, angry, crying"
     }
   }

@@ -1,0 +1,17 @@
+{
+  "generator": "OpenAI image_gen",
+  "mode": "edit",
+  "source": "art/concept-ai/normal-c/A07.png",
+  "crop": {
+    "left": 256,
+    "top": 16,
+    "width": 256,
+    "height": 256
+  },
+  "resize": [
+    768,
+    768
+  ],
+  "transparent_background": false,
+  "prompt": "Tiny precise palette edit of the attached anime sprite head crop. Change only the pale WHITE / icy translucent fabric at the very TOP of the miniature captain's cap into clean light amber ORANGE (warning orange like apricot, around #FFAC50), preserving its cel shaded highlights, existing projected translucency and the hair strand showing through. Keep all other elements identical: the near-black navy front panel below it stays dark navy. The black strap and entire dark bill / brim of the cap stay exactly their ORIGINAL DEEP NAVY, NO orange on brim. The small white ship's wheel emblem remains pure white with its original eight spokes. Crisp dark outlines. No other design changes, no glow. Do not alter ears, hair, face, eyes, background or framing. Same square crop and proportions."
+}
