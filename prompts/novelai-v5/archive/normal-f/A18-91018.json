@@ -1,0 +1,66 @@
+{
+  "input": "1girl, solo, extreme close-up, face focus, 1.8::sweatdrop on cheek::, white background, anime screencap, clean thin lineart, flat colors, cel shading, opaque, solid white background, very aesthetic, masterpiece, no text",
+  "model": "nai-diffusion-5-full-inpainting",
+  "action": "infill",
+  "parameters": {
+    "params_version": 4,
+    "width": 896,
+    "height": 1024,
+    "scale": 4.5,
+    "sampler": "k_euler_ancestral",
+    "steps": 28,
+    "ucPreset": 0,
+    "qualityToggle": true,
+    "dynamic_thresholding": false,
+    "controlnet_strength": 1,
+    "legacy": false,
+    "add_original_image": false,
+    "cfg_rescale": 0,
+    "noise_schedule": "karras",
+    "legacy_v3_extend": false,
+    "skip_cfg_above_sigma": null,
+    "deliberate_euler_ancestral_bug": false,
+    "prefer_brownian": true,
+    "n_samples": 1,
+    "seed": 91018,
+    "extra_noise_seed": 91018,
+    "strength": 1,
+    "noise": 0,
+    "negative_prompt": "transparent background, transparency, shaded face, lowres, worst quality, bad anatomy, blurry, deformed eyes, extra eyes, chibi, thick eyebrows, text, watermark, large sweatdrop, many sweatdrops, multiple drops, tears, crying, blush, makeup, freckles, mole, tears streaming",
+    "v4_prompt": {
+      "caption": {
+        "base_caption": "1girl, solo, extreme close-up, face focus, 1.8::sweatdrop on cheek::, white background, anime screencap, clean thin lineart, flat colors, cel shading, opaque, solid white background, very aesthetic, masterpiece, no text",
+        "char_captions": [
+          {
+            "char_caption": "adult fox woman, white hair, fox ears, white bangs, thin dark semi-rimless eyewear, glasses, red eyes, crimson irises, small captain hat, hairclip, 2.5::one small sweatdrop on cheek, single anime sweatdrop, cold sweat, manga sweat bead ::, nervous smile, nervous, embarrassed, surprised, wide eyes, tiny white glint on sweat, closed mouth",
+            "centers": [
+              {
+                "x": 0.5,
+                "y": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "use_coords": false,
+      "use_order": true
+    },
+    "v4_negative_prompt": {
+      "caption": {
+        "base_caption": "transparent background, transparency, shaded face, lowres, worst quality, bad anatomy, blurry, deformed eyes, extra eyes, chibi, thick eyebrows, text, watermark, large sweatdrop, many sweatdrops, multiple drops, tears, crying, blush, makeup, freckles, mole, tears streaming",
+        "char_captions": [
+          {
+            "char_caption": "",
+            "centers": [
+              {
+                "x": 0.5,
+                "y": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "legacy_uc": false
+    }
+  }
+}
