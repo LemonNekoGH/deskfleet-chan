@@ -1,0 +1,66 @@
+{
+  "input": "1girl, solo, full body, standing, white background, clean thin lineart, anime screencap, flat colors, cel shading, simple shading, high quality, very aesthetic, masterpiece, no text",
+  "model": "nai-diffusion-5-full",
+  "action": "img2img",
+  "parameters": {
+    "params_version": 4,
+    "width": 832,
+    "height": 1216,
+    "scale": 4.7,
+    "sampler": "k_euler_ancestral",
+    "steps": 28,
+    "ucPreset": 0,
+    "qualityToggle": true,
+    "dynamic_thresholding": false,
+    "controlnet_strength": 1,
+    "legacy": false,
+    "add_original_image": true,
+    "cfg_rescale": 0,
+    "noise_schedule": "karras",
+    "legacy_v3_extend": false,
+    "skip_cfg_above_sigma": null,
+    "deliberate_euler_ancestral_bug": false,
+    "prefer_brownian": true,
+    "n_samples": 1,
+    "seed": 92004,
+    "extra_noise_seed": 92004,
+    "strength": 0.374,
+    "noise": 0,
+    "negative_prompt": "lowres, bad anatomy, bad hands, spread fingers, splayed fingers, parted fingers, thin fingers, long fingernails, bad proportions, fist, clenched fists, fist in palm, interlocked fingers, crossed fingers, hands together, hands clasped, two hands on face, touching chin, touching hair, hand on chest, hand on neck, holding object, cutout gloves, open eyes, smiling, sad, blushing, crying, pointy elbow, stiff sleeves, short arms, extra arms, multiple hands, extra fingers, missing fingers, long fingers, disembodied hand, unnatural wrist, fused fingers, bare arms, short sleeves, elbow up, full-finger gloves, stiff arm, overly long wrist, detached sleeves, wristband, watch, bracelet, holding, text, watercolor, 3d, gradient, deformed fingers, chibi",
+    "v4_prompt": {
+      "caption": {
+        "base_caption": "1girl, solo, full body, standing, white background, clean thin lineart, anime screencap, flat colors, cel shading, simple shading, high quality, very aesthetic, masterpiece, no text",
+        "char_captions": [
+          {
+            "char_caption": "adult arctic fox woman, white fox ears, long white hair, blue inner hair, glasses, red eyes, white bangs, mini white peaked cap with black visor and ship wheel emblem, small dark square hairclip with white fox icon, white shirt, dark navy necktie with two red chevrons, white lapels, black belt, light blue coat, 1.15::long light blue sleeves, fabric folds at elbow, white turned back cuffs, single thin red stripe on cuff, black fingerless gloves, bare fingertips, bare wrist ::, 1.4::yawning, covering own mouth with one hand, palm facing mouth, back of hand visible, fingertips touching lips, four fingers together, hand over mouth ::, 1.25::sleepy, closed eyes, yawning, mouth covered, drooping fox ears ::, plain black fingerless gloves, exposed fingertips, bent elbow, relaxed elbow down at waist level, short bare wrist, other hand in coat pocket, folds in blue sleeves, detailed hands, blue pleated skirt, thighhighs, black boots, huge fluffy white fox tail with blue tip",
+            "centers": [
+              {
+                "x": 0.5,
+                "y": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "use_coords": false,
+      "use_order": true
+    },
+    "v4_negative_prompt": {
+      "caption": {
+        "base_caption": "lowres, bad anatomy, bad hands, spread fingers, splayed fingers, parted fingers, thin fingers, long fingernails, bad proportions, fist, clenched fists, fist in palm, interlocked fingers, crossed fingers, hands together, hands clasped, two hands on face, touching chin, touching hair, hand on chest, hand on neck, holding object, cutout gloves, open eyes, smiling, sad, blushing, crying, pointy elbow, stiff sleeves, short arms, extra arms, multiple hands, extra fingers, missing fingers, long fingers, disembodied hand, unnatural wrist, fused fingers, bare arms, short sleeves, elbow up, full-finger gloves, stiff arm, overly long wrist, detached sleeves, wristband, watch, bracelet, holding, text, watercolor, 3d, gradient, deformed fingers, chibi",
+        "char_captions": [
+          {
+            "char_caption": "",
+            "centers": [
+              {
+                "x": 0.5,
+                "y": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "legacy_uc": false
+    }
+  }
+}
