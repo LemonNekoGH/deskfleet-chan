@@ -28,6 +28,12 @@ In [A11](../art/concept-ai/normal-d/alternates.png), the captain stays upright, 
 4. Start with paired eyes and a separate mouth. Split eyebrows or individual eyes when a reaction needs them. For crossed arms, include the affected sleeves, shadows and coat folds in a pose-specific layer. Reconstruct hidden fabric where moving an arm exposes it.
 5. Compare the lossless composite against the decoded base. Require zero changed pixels outside the approved mask, including its feathered edge in the mask. Toggle between expressions at full size and in a fixed bust crop. Check for jumping frames, drifting pupils, seams and lost coral-crimson accents.
 
+### Arm gestures
+
+Generate each complete arm from shoulder to fingertips in NovelAI. When the hands touch, generate both arms together in one pass. Keep the source at standing-art scale, restore the crop offset and use a mask to extract the gesture. Preserve the original face, accessories and surrounding art. If a wrist or sleeve does not fit, reroll the gesture. Avoid stretching, compressing or joining individual limb segments.
+
+For [A14 with palms together](../art/concept-ai/normal-e/README.md), the isolated arms preserve the source RGB values. The gesture layer also restores the clothing and hair exposed by the pose change.
+
 ## First audition
 
 [View the three finished studies, gesture alternatives and replacement layers](../art/concept-ai/normal-a/README.md).
