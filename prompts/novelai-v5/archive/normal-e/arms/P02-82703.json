@@ -1,0 +1,66 @@
+{
+  "input": "1girl, solo, upper body, cowboy shot, white background, clean thin lineart, anime screencap, flat colors, cel shading, simple shading, high quality, very aesthetic, masterpiece, no text",
+  "model": "nai-diffusion-5-full",
+  "action": "img2img",
+  "parameters": {
+    "params_version": 4,
+    "width": 1024,
+    "height": 1024,
+    "scale": 4.7,
+    "sampler": "k_euler_ancestral",
+    "steps": 28,
+    "ucPreset": 0,
+    "qualityToggle": true,
+    "dynamic_thresholding": false,
+    "controlnet_strength": 1,
+    "legacy": false,
+    "add_original_image": true,
+    "cfg_rescale": 0,
+    "noise_schedule": "karras",
+    "legacy_v3_extend": false,
+    "skip_cfg_above_sigma": null,
+    "deliberate_euler_ancestral_bug": false,
+    "prefer_brownian": true,
+    "n_samples": 1,
+    "seed": 82703,
+    "extra_noise_seed": 82703,
+    "strength": 0.49,
+    "noise": 0,
+    "negative_prompt": "lowres, bad anatomy, bad hands, bad proportions, spread fingers, splayed fingers, holding hat, hand on headwear, peace sign, military salute, saluting, floating hand, gap, hand beside head, fingers pointing up, covering eyes, covering mouth, pointy elbow, stiff sleeves, short arms, extra arms, multiple hands, extra fingers, missing fingers, long fingers, disembodied hand, unnatural wrist, straight fingers, fused fingers, bare arms, short sleeves, elbow up, full-finger gloves, stiff arm, overly long wrist, detached sleeves, wristband, watch, bracelet, holding, text, watercolor, 3d, gradient, deformed fingers, chibi",
+    "v4_prompt": {
+      "caption": {
+        "base_caption": "1girl, solo, upper body, cowboy shot, white background, clean thin lineart, anime screencap, flat colors, cel shading, simple shading, high quality, very aesthetic, masterpiece, no text",
+        "char_captions": [
+          {
+            "char_caption": "adult arctic fox woman, white fox ears, long white hair, blue inner hair, glasses, red eyes, white bangs, mini white peaked cap with black visor and ship wheel emblem, small dark square hairclip with white fox icon, looking at viewer, white shirt, dark navy necktie with two red chevrons, white lapels, black belt, light blue coat, 1.15::long light blue sleeves, fabric folds at elbow, white turned back cuffs, single thin red stripe on cuff, black fingerless gloves, bare fingertips, bare wrist ::, arm bent, elbow down, relaxed shoulder, hand up, wrist next to face, 1.45::hand on own forehead, facepalm, headache, holding own head, fingers on forehead ::, weary, exasperated, half-closed eyes, looking at viewer, eyebrows visible, 1.2::natural fingers, relaxed hand ::, fingertips touching forehead, side of hand, back of hand, detailed hands, slender fingers, short black fingerless gloves",
+            "centers": [
+              {
+                "x": 0.5,
+                "y": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "use_coords": false,
+      "use_order": true
+    },
+    "v4_negative_prompt": {
+      "caption": {
+        "base_caption": "lowres, bad anatomy, bad hands, bad proportions, spread fingers, splayed fingers, holding hat, hand on headwear, peace sign, military salute, saluting, floating hand, gap, hand beside head, fingers pointing up, covering eyes, covering mouth, pointy elbow, stiff sleeves, short arms, extra arms, multiple hands, extra fingers, missing fingers, long fingers, disembodied hand, unnatural wrist, straight fingers, fused fingers, bare arms, short sleeves, elbow up, full-finger gloves, stiff arm, overly long wrist, detached sleeves, wristband, watch, bracelet, holding, text, watercolor, 3d, gradient, deformed fingers, chibi",
+        "char_captions": [
+          {
+            "char_caption": "",
+            "centers": [
+              {
+                "x": 0.5,
+                "y": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "legacy_uc": false
+    }
+  }
+}

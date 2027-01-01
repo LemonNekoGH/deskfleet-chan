@@ -1,0 +1,66 @@
+{
+  "input": "1girl, solo, upper body, white background, clean thin lineart, anime screencap, flat colors, cel shading, simple shading, high quality, very aesthetic, masterpiece, no text",
+  "model": "nai-diffusion-5-full",
+  "action": "img2img",
+  "parameters": {
+    "params_version": 4,
+    "width": 1024,
+    "height": 1024,
+    "scale": 4.7,
+    "sampler": "k_euler_ancestral",
+    "steps": 28,
+    "ucPreset": 0,
+    "qualityToggle": true,
+    "dynamic_thresholding": false,
+    "controlnet_strength": 1,
+    "legacy": false,
+    "add_original_image": true,
+    "cfg_rescale": 0,
+    "noise_schedule": "karras",
+    "legacy_v3_extend": false,
+    "skip_cfg_above_sigma": null,
+    "deliberate_euler_ancestral_bug": false,
+    "prefer_brownian": true,
+    "n_samples": 1,
+    "seed": 82412,
+    "extra_noise_seed": 82412,
+    "strength": 0.56,
+    "noise": 0,
+    "negative_prompt": "lowres, bad anatomy, bad hands, bad proportions, peace sign, salute, pointy elbow, stiff sleeves, short arms, extra arms, multiple hands, extra fingers, missing fingers, long fingers, fused fingers, bare arms, short sleeves, elbow up, full-finger gloves, stiff arm, overly long wrist, detached sleeves, wristband, watch, bracelet, holding, text, watercolor, 3d, gradient, deformed fingers, chibi",
+    "v4_prompt": {
+      "caption": {
+        "base_caption": "1girl, solo, upper body, white background, clean thin lineart, anime screencap, flat colors, cel shading, simple shading, high quality, very aesthetic, masterpiece, no text",
+        "char_captions": [
+          {
+            "char_caption": "adult arctic fox woman, white fox ears, long white hair, blue inner hair, glasses, red eyes, white bangs, captain hat, looking at viewer, white shirt, necktie, black belt, light blue coat, 1.35::long light blue sleeves, fabric folds at elbow, white turned back cuffs, single thin red stripe on cuff, black fingerless gloves, bare fingertips, bare wrist ::, 1.25::arm bent, relaxed shoulder, elbow bent outward, elbow down near waist, hand up ::, 1.55::hand to own temple, fingertips resting on forehead, rubbing own temples, tired, exasperated, hand on head ::, natural slim fingers, back of hand, long elegant fingers together gently against side of forehead, relaxed wrist, hand on side of face, touching forehead above glasses",
+            "centers": [
+              {
+                "x": 0.5,
+                "y": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "use_coords": false,
+      "use_order": true
+    },
+    "v4_negative_prompt": {
+      "caption": {
+        "base_caption": "lowres, bad anatomy, bad hands, bad proportions, peace sign, salute, pointy elbow, stiff sleeves, short arms, extra arms, multiple hands, extra fingers, missing fingers, long fingers, fused fingers, bare arms, short sleeves, elbow up, full-finger gloves, stiff arm, overly long wrist, detached sleeves, wristband, watch, bracelet, holding, text, watercolor, 3d, gradient, deformed fingers, chibi",
+        "char_captions": [
+          {
+            "char_caption": "",
+            "centers": [
+              {
+                "x": 0.5,
+                "y": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      "legacy_uc": false
+    }
+  }
+}
