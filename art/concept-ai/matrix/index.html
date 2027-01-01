@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>舰长的工作日 · 表情动作矩阵</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142849;background:#edf5fc;font:16px/1.45 "Alibaba PuHuiTi","PingFang SC","Microsoft YaHei",sans-serif}main{width:min(1260px,100%);margin:auto;padding:0 14px 24px}
+nav{display:flex;align-items:center;gap:6px;overflow-x:auto;padding:14px 0;position:sticky;top:0;background:#edf5fc;z-index:1}button,a{font:inherit;font-weight:650;color:#254965;cursor:pointer;border:0;background:#fff;padding:9px 14px;text-decoration:none;white-space:nowrap;border-radius:6px}
+button:is(:hover,:focus-visible),a:hover{background:#c6e9ff}nav [aria-pressed=true],#back{background:#152b4b;color:white}nav a{margin-left:auto}p{margin:0 0 12px;color:#426082;font-size:14px}
+#scroller{overflow:auto}#poster{position:relative;min-width:815px}#poster img{display:block;width:100%}#targets button{position:absolute;background:none;border-radius:0}#targets button:hover,#targets button:focus-visible{outline:4px solid #fe375b;outline-offset:-4px;background:#9ad9ff15}
+dialog{padding:0;width:min(940px,95vw);border:0;border-radius:14px;color:inherit;background:#fff}dialog::backdrop{background:#0c1d39c9}#body{display:grid;grid-template-columns:52% 48%;align-items:center}#figure{width:min(100%,58vh);aspect-ratio:2/3;position:relative;margin:auto}#figure img{width:100%;position:absolute;inset:0}
+aside{padding:28px;height:100%;background:#eff7ff;display:flex;flex-direction:column;justify-content:center}#back{align-self:flex-end;margin-bottom:auto}#code{color:#3975a2;font-weight:700;margin-top:16px}h2{font-size:clamp(21px,2.3vw,31px);margin:8px 0}blockquote{margin:12px 0 20px;padding:12px 14px;background:white;border-left:5px solid #fa375f;font-size:clamp(19px,2vw,25px);font-weight:650}
+#layers{display:flex;flex-wrap:wrap;gap:7px}label{font-size:14px;padding:5px 9px;background:white;cursor:pointer;border-radius:4px}input{accent-color:#16699b;vertical-align:middle}footer{display:flex;gap:8px;margin-top:auto;padding-top:20px}footer button{flex:auto}
+@media(max-width:700px){main{padding-inline:8px}#body{grid-template-columns:auto}#figure{width:min(100%,34vh)}aside{padding:14px}#back{position:absolute;right:12px;top:12px}#code{margin-top:0}h2{margin:3px 0}blockquote{margin:6px 0;padding:8px}footer{padding-top:12px}button,a{padding:9px 10px}}
+</style>
+<main>
+<nav id="tabs" aria-label="切换矩阵"><a id="png" target="_blank" rel="noopener">高清原图 ↗</a></nav>
+<p>点击任意立绘，查看全身立绘。可以逐层开关部件，也可以用方向键对照相邻组合。</p>
+<div id="scroller"><div id="poster"><img id="sheet" alt=""><div id="targets"></div></div></div>
+</main>
+<dialog id="detail" aria-labelledby="heading">
+<div id="body"><div id="figure"></div><aside>
+<button id="back">返回矩阵 ×</button><div id="code"></div><h2 id="heading"></h2>
+<blockquote id="quote"></blockquote><p>部件图层</p><div id="layers"></div>
+<footer><button id="prev">← 上一格</button><button id="next">下一格 →</button></footer>
+</aside></div>
+</dialog>
+<script>
+const data={"all":[{"name":"01-review.png","W":2254,"H":2782,"left":190,"top":218,"w":504,"h":540,"cap":78,"gap":6,"grid":[[{"f":13,"m":13,"g":14,"face":["normal-e/layers/A13-eyes.png","normal-e/layers/A13-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"你确定你没有过度设计？"},{"f":13,"m":13,"g":7,"face":["normal-e/layers/A13-eyes.png","normal-e/layers/A13-mouth.png"],"pose":["normal-b/layers/P07.png"],"ar":[],"extras":[],"line":"这层抽象，谁在用？"},{"f":13,"m":13,"g":1,"face":["normal-e/layers/A13-eyes.png","normal-e/layers/A13-mouth.png"],"pose":["normal-a/layers/P01.png"],"ar":[],"extras":[],"line":"三个服务，发一条通知？"},{"f":13,"m":13,"g":12,"face":["normal-e/layers/A13-eyes.png","normal-e/layers/A13-mouth.png"],"pose":["normal-d/layers/P12.png"],"ar":[],"extras":[],"line":"先把需求再念一遍。"}],[{"f":4,"m":4,"g":14,"face":["normal-a/nai/layers/A04-eyes.png","normal-a/nai/layers/A04-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"我看了两遍。真的。"},{"f":4,"m":4,"g":7,"face":["normal-a/nai/layers/A04-eyes.png","normal-a/nai/layers/A04-mouth.png"],"pose":["normal-b/layers/P07.png"],"ar":[],"extras":[],"line":"怎么又绕回来了……"},{"f":4,"m":4,"g":1,"face":["normal-a/nai/layers/A04-eyes.png","normal-a/nai/layers/A04-mouth.png"],"pose":["normal-a/layers/P01.png"],"ar":[],"extras":[],"line":"所以，还是第一版。"},{"f":4,"m":4,"g":12,"face":["normal-a/nai/layers/A04-eyes.png","normal-a/nai/layers/A04-mouth.png"],"pose":["normal-d/layers/P12.png"],"ar":[],"extras":[],"line":"说好的只改一行呢？"}],[{"f":3,"m":3,"g":14,"face":["normal-a/nai/layers/A03-eyes.png","normal-a/nai/layers/A03-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"这次可没绕路哦。"},{"f":3,"m":3,"g":7,"face":["normal-a/nai/layers/A03-eyes.png","normal-a/nai/layers/A03-mouth.png"],"pose":["normal-b/layers/P07.png"],"ar":[],"extras":[],"line":"嗯？刚才那句再夸一遍。"},{"f":3,"m":3,"g":1,"face":["normal-a/nai/layers/A03-eyes.png","normal-a/nai/layers/A03-mouth.png"],"pose":["normal-a/layers/P01.png"],"ar":[],"extras":[],"line":"哼哼，我就知道。"},{"f":3,"m":3,"g":12,"face":["normal-a/nai/layers/A03-eyes.png","normal-a/nai/layers/A03-mouth.png"],"pose":["normal-d/layers/P12.png"],"ar":[],"extras":[],"line":"好吧，算我有点厉害。"}],[{"f":1,"m":1,"g":14,"face":["normal-c/layers/A01-eyes.png","normal-c/layers/A01-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"这段注释，眼熟吗？"},{"f":1,"m":1,"g":7,"face":["normal-c/layers/A01-eyes.png","normal-c/layers/A01-mouth.png"],"pose":["normal-b/layers/P07.png"],"ar":[],"extras":[],"line":"猜猜是谁写的？"},{"f":1,"m":1,"g":1,"face":["normal-c/layers/A01-eyes.png","normal-c/layers/A01-mouth.png"],"pose":["normal-a/layers/P01.png"],"ar":[],"extras":[],"line":"放心，我没看提交人。"},{"f":1,"m":1,"g":12,"face":["normal-c/layers/A01-eyes.png","normal-c/layers/A01-mouth.png"],"pose":["normal-d/layers/P12.png"],"ar":[],"extras":[],"line":"好啦，给你留点面子。"}]],"title":"方案评审"},{"name":"02-debug.png","W":2254,"H":2782,"left":190,"top":218,"w":504,"h":540,"cap":78,"gap":6,"grid":[[{"f":5,"m":5,"g":7,"face":["normal-b/layers/A05-downcast.png","normal-b/layers/A05-mouth.png"],"pose":["normal-b/layers/P07.png"],"ar":[],"extras":[],"line":"我再顺一遍调用顺序。"},{"f":5,"m":5,"g":70,"face":["normal-b/layers/A05-downcast.png","normal-b/layers/A05-mouth.png"],"pose":["normal-b/layers/P07.png"],"ar":["normal-b/layers/ar-desktop-compact.png"],"extras":[],"line":"奇怪了？刚刚还是好的呀"},null,{"f":5,"m":5,"g":15,"face":["normal-b/layers/A05-downcast.png","normal-b/layers/A05-mouth.png"],"pose":["normal-e/layers/P15.png"],"ar":[],"extras":[],"line":"等一下，快想通了。"}],[{"f":6,"m":6,"g":7,"face":["normal-b/layers/A06-eyes.png","normal-b/layers/A06-mouth.png"],"pose":["normal-b/layers/P07.png"],"ar":[],"extras":[],"line":"咦，多出来的进程是谁？"},{"f":6,"m":6,"g":70,"face":["normal-b/layers/A06-eyes.png","normal-b/layers/A06-mouth.png"],"pose":["normal-b/layers/P07.png"],"ar":["normal-b/layers/ar-desktop-compact.png"],"extras":[],"line":"这台桌面有人在用吗？"},null,{"f":6,"m":6,"g":15,"face":["normal-b/layers/A06-eyes.png","normal-b/layers/A06-mouth.png"],"pose":["normal-e/layers/P15.png"],"ar":[],"extras":[],"line":"能让我试个办法吗？"}],[{"f":7,"m":7,"g":7,"face":["normal-c/layers/A07-eyes.png","normal-c/layers/A07-mouth.png"],"pose":["normal-b/layers/P07.png"],"ar":[],"extras":[],"line":"啊？我刚改了什么？"},{"f":7,"m":7,"g":70,"face":["normal-c/layers/A07-eyes.png","normal-c/layers/A07-mouth.png"],"pose":["normal-b/layers/P07.png"],"ar":["normal-b/layers/ar-desktop-compact.png"],"extras":[],"line":"等、等等，先别关！"},{"f":7,"m":7,"g":9,"face":["normal-c/layers/A07-eyes.png","normal-c/layers/A07-mouth.png"],"pose":["normal-c/layers/P09.png","normal-c/layers/tail-bristled.png","normal-c/layers/ears-alert.png","normal-c/layers/cap-amber-crown.png"],"ar":["normal-c/layers/ar-machine-offline.png"],"extras":["炸尾","警觉耳","橙色帽冠"],"line":"三号机怎么掉线了？！"},{"f":7,"m":7,"g":15,"face":["normal-c/layers/A07-eyes.png","normal-c/layers/A07-mouth.png"],"pose":["normal-e/layers/P15.png"],"ar":[],"extras":[],"line":"拜托，日志一定要在……"}],[{"f":14,"m":14,"g":7,"face":["normal-e/layers/A14-eyes-crimson.png","normal-e/layers/A14-mouth.png"],"pose":["normal-b/layers/P07.png","normal-e/layers/ears-perked.png"],"ar":[],"extras":["竖耳"],"line":"啊，原来是时区！"},{"f":14,"m":14,"g":70,"face":["normal-e/layers/A14-eyes-crimson.png","normal-e/layers/A14-mouth.png"],"pose":["normal-b/layers/P07.png","normal-e/layers/ears-perked.png"],"ar":["normal-b/layers/ar-desktop-compact.png"],"extras":["竖耳"],"line":"你看，这里差了八小时！"},null,{"f":14,"m":14,"g":15,"face":["normal-e/layers/A14-eyes-crimson.png","normal-e/layers/A14-mouth.png"],"pose":["normal-e/layers/P15.png","normal-e/layers/ears-perked.png"],"ar":[],"extras":["竖耳"],"line":"啊！我知道了！"}]],"title":"排障现场"},{"name":"03-crew.png","W":2254,"H":2158,"left":190,"top":218,"w":504,"h":540,"cap":78,"gap":6,"grid":[[{"f":10,"m":10,"g":11,"face":["normal-d/layers/A10-eyes.png","normal-d/layers/A10-mouth.png"],"pose":["normal-d/layers/P11.png"],"ar":[],"extras":[],"line":"继续。"},{"f":10,"m":10,"g":10,"face":["normal-d/layers/A10-eyes.png","normal-d/layers/A10-mouth.png"],"pose":["normal-c/layers/P10.png"],"ar":[],"extras":[],"line":"这一轮我来盯。"},{"f":10,"m":10,"g":8,"face":["normal-d/layers/A10-eyes.png","normal-d/layers/A10-mouth.png"],"pose":["normal-c/layers/P08.png"],"ar":[],"extras":[],"line":"各位，报一下进度。"},{"f":10,"m":10,"g":16,"face":["normal-d/layers/A10-eyes.png","normal-d/layers/A10-mouth.png"],"pose":["normal-e/layers/P16.png"],"ar":[],"extras":[],"line":"把最慢的那个任务给我。"}],[{"f":9,"m":9,"g":11,"face":["normal-c/layers/A09-eyes.png","normal-c/layers/A09-mouth.png"],"pose":["normal-d/layers/P11.png"],"ar":[],"extras":[],"line":"可以，按这个方案走。"},{"f":9,"m":9,"g":10,"face":["normal-c/layers/A09-eyes.png","normal-c/layers/A09-mouth.png"],"pose":["normal-c/layers/P10.png"],"ar":[],"extras":[],"line":"交给我，能搞定。"},{"f":9,"m":9,"g":8,"face":["normal-c/layers/A09-eyes.png","normal-c/layers/A09-mouth.png"],"pose":["normal-c/layers/P08.png"],"ar":[],"extras":[],"line":"敢不敢再跑一遍？"},{"f":9,"m":9,"g":16,"face":["normal-c/layers/A09-eyes.png","normal-c/layers/A09-mouth.png"],"pose":["normal-e/layers/P16.png"],"ar":[],"extras":[],"line":"来，我给你演示一次。"}],[{"f":15,"m":15,"g":11,"face":["normal-e/layers/A15-eyes.png","normal-e/layers/A15-mouth.png"],"pose":["normal-d/layers/P11.png"],"ar":[],"extras":[],"line":"先去休息一会儿吧。"},{"f":15,"m":15,"g":10,"face":["normal-e/layers/A15-eyes.png","normal-e/layers/A15-mouth.png"],"pose":["normal-c/layers/P10.png"],"ar":[],"extras":[],"line":"我会等最后一个 Agent。"},{"f":15,"m":15,"g":8,"face":["normal-e/layers/A15-eyes.png","normal-e/layers/A15-mouth.png"],"pose":["normal-c/layers/P08.png"],"ar":[],"extras":[],"line":"今天大家都做得很好。"},{"f":15,"m":15,"g":16,"face":["normal-e/layers/A15-eyes.png","normal-e/layers/A15-mouth.png"],"pose":["normal-e/layers/P16.png"],"ar":[],"extras":[],"line":"辛苦啦，剩下的交给我啦"}]],"title":"舰长带队"},{"name":"04-after.png","W":2254,"H":3518,"left":190,"top":218,"w":504,"h":724,"cap":78,"gap":6,"grid":[[{"f":0,"m":0,"g":0,"face":[],"pose":[],"ar":[],"extras":[],"line":"还有一个任务在跑。"},{"f":0,"m":0,"g":3,"face":[],"pose":["normal-a/layers/P03.png"],"ar":[],"extras":[],"line":"我等它跑完。"},{"f":0,"m":0,"g":13,"face":[],"pose":["normal-d/layers/P13.png","normal-d/layers/tail-low.png"],"ar":[],"extras":["垂尾"],"line":"空调是不是有点冷？"},{"f":0,"m":0,"g":15,"face":[],"pose":["normal-e/layers/P15.png"],"ar":[],"extras":[],"line":"好，最后再核对一次。"}],[{"f":11,"m":11,"g":0,"face":["normal-d/layers/A11-eyes.png","normal-d/layers/A11-mouth.png"],"pose":["normal-d/layers/ears-sideways.png"],"ar":[],"extras":["飞机耳"],"line":"你又跳过测试了？"},{"f":11,"m":11,"g":3,"face":["normal-d/layers/A11-eyes.png","normal-d/layers/A11-mouth.png"],"pose":["normal-a/layers/P03.png","normal-d/layers/ears-sideways.png"],"ar":[],"extras":["飞机耳"],"line":"我可一直等着结果呢。"},{"f":11,"m":11,"g":13,"face":["normal-d/layers/A11-eyes.png","normal-d/layers/A11-mouth.png"],"pose":["normal-d/layers/P13.png","normal-d/layers/ears-sideways.png","normal-d/layers/tail-low.png"],"ar":[],"extras":["飞机耳","垂尾"],"line":"下次记得先问我。"},{"f":11,"m":11,"g":15,"face":["normal-d/layers/A11-eyes.png","normal-d/layers/A11-mouth.png"],"pose":["normal-e/layers/P15.png","normal-d/layers/ears-sideways.png"],"ar":[],"extras":["飞机耳"],"line":"这次请把测试跑完。"}],[{"f":8,"m":8,"g":0,"face":["normal-a/nai/layers/A08-eyes.png","normal-a/nai/layers/A08-mouth.png","normal-a/nai/layers/A08-blush.png"],"pose":[],"ar":[],"extras":[],"line":"诶？刚才是在夸我？"},{"f":8,"m":8,"g":3,"face":["normal-a/nai/layers/A08-eyes.png","normal-a/nai/layers/A08-mouth.png","normal-a/nai/layers/A08-blush.png"],"pose":["normal-a/layers/P03.png"],"ar":[],"extras":[],"line":"那……再说一遍？"},{"f":8,"m":8,"g":13,"face":["normal-a/nai/layers/A08-eyes.png","normal-a/nai/layers/A08-mouth.png","normal-a/nai/layers/A08-blush.png"],"pose":["normal-d/layers/P13.png","normal-d/layers/tail-low.png"],"ar":[],"extras":["垂尾"],"line":"咳，是有点开心啦。"},{"f":8,"m":8,"g":15,"face":["normal-a/nai/layers/A08-eyes.png","normal-a/nai/layers/A08-mouth.png","normal-a/nai/layers/A08-blush.png"],"pose":["normal-e/layers/P15.png"],"ar":[],"extras":[],"line":"刚刚那段别写进日报。"}],[{"f":12,"m":12,"g":0,"face":["normal-d/layers/A12-eyes.png","normal-d/layers/A12-mouth.png"],"pose":[],"ar":[],"extras":[],"line":"终于，全绿了。"},{"f":12,"m":12,"g":3,"face":["normal-d/layers/A12-eyes.png","normal-d/layers/A12-mouth.png"],"pose":["normal-a/layers/P03.png"],"ar":[],"extras":[],"line":"呼，差点以为要通宵。"},{"f":12,"m":12,"g":13,"face":["normal-d/layers/A12-eyes.png","normal-d/layers/A12-mouth.png"],"pose":["normal-d/layers/P13.png","normal-d/layers/tail-low.png"],"ar":[],"extras":["垂尾"],"line":"这回真的修好了。"},{"f":12,"m":12,"g":15,"face":["normal-d/layers/A12-eyes.png","normal-d/layers/A12-mouth.png"],"pose":["normal-e/layers/P15.png"],"ar":[],"extras":[],"line":"太好了，大家都能下班了。"}]],"title":"收工之前"},{"name":"05-features.png","W":1806,"H":2166,"left":190,"top":218,"w":392,"h":386,"cap":78,"gap":6,"grid":[[{"f":4,"m":4,"g":14,"face":["normal-a/nai/layers/A04-eyes.png","normal-a/nai/layers/A04-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"……"},{"f":4,"m":13,"g":14,"face":["normal-a/nai/layers/A04-eyes.png","normal-e/layers/A13-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"你再说一遍？"},{"f":4,"m":3,"g":14,"face":["normal-a/nai/layers/A04-eyes.png","normal-a/nai/layers/A03-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"行，我听你编。"},{"f":4,"m":14,"g":14,"face":["normal-a/nai/layers/A04-eyes.png","normal-e/layers/A14-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"哈，果然是缓存。"}],[{"f":13,"m":4,"g":14,"face":["normal-e/layers/A13-eyes.png","normal-a/nai/layers/A04-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"这也能过？"},{"f":13,"m":13,"g":14,"face":["normal-e/layers/A13-eyes.png","normal-e/layers/A13-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"你确定吗？"},{"f":13,"m":3,"g":14,"face":["normal-e/layers/A13-eyes.png","normal-a/nai/layers/A03-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"你是不是漏了一步？"},{"f":13,"m":14,"g":14,"face":["normal-e/layers/A13-eyes.png","normal-e/layers/A14-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"啊，抓到你了。"}],[{"f":3,"m":4,"g":14,"face":["normal-a/nai/layers/A03-eyes.png","normal-a/nai/layers/A04-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"嗯，意料之中。"},{"f":3,"m":13,"g":14,"face":["normal-a/nai/layers/A03-eyes.png","normal-e/layers/A13-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"这次几分？"},{"f":3,"m":3,"g":14,"face":["normal-a/nai/layers/A03-eyes.png","normal-a/nai/layers/A03-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"还挺会夸人的嘛。"},{"f":3,"m":14,"g":14,"face":["normal-a/nai/layers/A03-eyes.png","normal-e/layers/A14-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"嘿嘿，全都猜对了！"}],[{"f":7,"m":4,"g":14,"face":["normal-c/layers/A07-eyes.png","normal-a/nai/layers/A04-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"糟了。"},{"f":7,"m":13,"g":14,"face":["normal-c/layers/A07-eyes.png","normal-e/layers/A13-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"咦？刚才那是谁？"},{"f":7,"m":3,"g":14,"face":["normal-c/layers/A07-eyes.png","normal-a/nai/layers/A03-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"啊哈哈……我能解释。"},{"f":7,"m":14,"g":14,"face":["normal-c/layers/A07-eyes.png","normal-e/layers/A14-mouth.png"],"pose":["normal-e/nai/layers/P14-low.png"],"ar":[],"extras":[],"line":"啊！备份还在！"}]],"title":"眼神与嘴型"}],"names":["平静","调侃","安心","小得意","无语","专注","好奇","慌张","难为情","自信","指挥","嗔怪","松口气","质疑","恍然大悟","温柔"],"gestures":{"0":"自然站姿","1":"抱臂","3":"捏袖口","7":"托腮","8":"单手叉腰","9":"举手 · 离线","10":"手按胸口","11":"摊手示意","12":"双手叉腰","13":"轻拢衣领","14":"推眼镜","15":"双手合十","16":"伸手接过","70":"托腮 · 桌面"}}
+const $=id=>document.getElementById(id)
+const {all,names,gestures}=data
+const two=n=>('0'+n).slice(-2)
+const aid=n=>'A'+two(n),pid=n=>'P'+two(n===70?7:n)
+const mouths={4:'平嘴',13:'微张',3:'浅笑',14:'开口笑'}
+let page=0,slot=0
+const tabs=all.map((v,n)=>{
+ const b=document.createElement('button')
+ b.textContent=two(n+1)+'  '+v.title
+ b.onclick=()=>select(n)
+ $('tabs').insertBefore(b,$('png'))
+ return b
+})
+function title(item){
+ return names[item.f]+(page===4?'眼神 · '+mouths[item.m]:'')+' × '+gestures[item.g]
+}
+function select(n){
+ page=n
+ const t=all[n]
+ tabs.forEach((b,i)=>b.setAttribute('aria-pressed',i===n))
+ $('sheet').src=$('png').href=t.name
+ $('sheet').alt=t.title+'，'+t.grid.length+' 行 '+t.grid[0].length+' 列的组合矩阵'
+ $('poster').style.aspectRatio=t.W+'/'+t.H
+ $('targets').replaceChildren()
+ t.grid.flat().forEach((item,i)=>{
+  if(!item)return
+  const b=document.createElement('button')
+  const X=x=>100*x/t.W+'%',Y=y=>100*y/t.H+'%'
+  Object.assign(b.style,{left:X(t.left+i%4*(t.w+t.gap)),top:Y(t.top+Math.floor(i/4)*(t.h+t.cap+t.gap)),width:X(t.w),height:Y(t.h+t.cap)})
+  b.setAttribute('aria-label',title(item)+'。'+item.line)
+  b.onclick=()=>show(i)
+  $('targets').append(b)
+ })
+ $('scroller').scrollLeft=0
+ window.scrollTo(0,0)
+}
+function moveBy(step){
+ const cells=all[page].grid.flat()
+ let target=slot
+ do {
+  target=(target+step+cells.length)%cells.length
+ } while(!cells[target])
+ if(target!==slot)show(target)
+}
+function show(n){
+ const cells=all[page].grid.flat()
+ const v=cells[n]
+ if(!v)return
+ slot=n
+ const active=cells.filter(Boolean)
+ $('code').textContent=all[page].title+'    ·    '+two(active.indexOf(v)+1)+' / '+active.length
+ $('heading').textContent=title(v)
+ $('quote').textContent=v.line
+ $('figure').replaceChildren()
+ $('layers').replaceChildren()
+ const namesByLayer={'tail-low':'垂尾','tail-bristled':'炸尾','ears-sideways':'飞机耳','ears-alert':'警觉耳','ears-perked':'竖耳','cap-amber-crown':'橙色帽冠','ar-machine-offline':'离线屏','ar-desktop-compact':'远程桌面'}
+ const parts=['normal-standing.jpg',...v.face,...v.pose,...v.ar]
+ const labels=['自然站姿',...v.face.map((_,i)=>[aid(v.f)+' 眼神',aid(v.m)+' 嘴型','脸红'][i]),...v.pose.map(x=>namesByLayer[x.split('/').pop().slice(0,-4)]??pid(v.g)+' '+gestures[v.g].split(' · ')[0]),...v.ar.map(x=>namesByLayer[x.split('/').pop().slice(0,-4)])]
+ const tailIndex=parts.findIndex(file=>file.endsWith('/tail-low.png')||file.endsWith('/tail-bristled.png'))
+ parts.forEach((file,i)=>{
+  const img=new Image()
+  img.alt=labels[i]
+  img.src='../'+file
+  $('figure').append(img)
+  const label=document.createElement('label')
+  const check=document.createElement('input')
+  check.type='checkbox'
+  check.checked=true
+  check.disabled=!i
+  check.onchange=()=>{
+   img.hidden=!check.checked
+   if(i===1+v.face.length&&tailIndex!==-1){
+    const tail=$('layers').children[tailIndex].firstChild
+    tail.disabled=!check.checked
+    $('figure').children[tailIndex].hidden=tail.disabled||!tail.checked
+   }
+  }
+  label.title=file
+  label.append(check,' '+labels[i])
+  $('layers').append(label)
+ })
+ if(!$('detail').open)$('detail').showModal()
+}
+$('back').onclick=()=>$('detail').close()
+$('prev').onclick=()=>moveBy(-1)
+$('next').onclick=()=>moveBy(1)
+$('detail').onkeydown=e=>{
+ const move={ArrowLeft:-1,ArrowRight:1,ArrowUp:-4,ArrowDown:4}[e.key]
+ if(move){e.preventDefault();moveBy(move)}
+}
+select(0)
+</script>
+</html>
